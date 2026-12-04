@@ -1,0 +1,29 @@
+# Orientation: looking at the board with the ethernet ports facing you
+gpio:
+  - name: Top Left (ETH facing to you)
+    line: GPIO13
+    active: low
+    emergency:
+      reason: lift
+      delay: 100
+
+  - name: Top Right (ETH facing to you)
+    line: GPIO12
+    active: low
+    emergency:
+      reason: lift
+      delay: 100
+
+  - name: Bottom Right (ETH facing to you)
+    line: GPIO10
+    active: low
+    emergency:
+      reason: stop
+      delay: 10
+
+  - name: Bottom Left (ETH facing to you)
+    line: GPIO11
+    active: low
+    emergency:
+      reason: stop
+      delay: 10

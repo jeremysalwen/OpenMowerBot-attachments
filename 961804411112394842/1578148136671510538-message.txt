@@ -1,0 +1,28 @@
+My log is silent afterwards.
+Then I shorted the HallSignal-GND pins, one after the other and got:
+```
+open_mower_ros  | [WARN] [1796329347.029181932]: Active Inputs bitmask: 8
+open_mower_ros  | [WARN] [1796329347.029243672]: "Bottom Left (ETH facing to you)" is active
+open_mower_ros  | [WARN] [1796329347.094062437]: Emergency reason changed from: '' to: 'LATCH, STOP'
+open_mower_ros  | [WARN] [1796329347.470620027]: No action found for "Bottom Left (ETH facing to you)", idle/short
+open_mower_ros  | [WARN] [1796329347.470675194]: Active Inputs bitmask: 0
+open_mower_ros  | [WARN] [1796329347.492165345]: Emergency reason changed from: 'LATCH, STOP' to: 'LATCH'
+open_mower_ros  | [WARN] [1796329355.050391206]: Active Inputs bitmask: 4
+open_mower_ros  | [WARN] [1796329355.050429817]: "Bottom Right (ETH facing to you)" is active
+open_mower_ros  | [WARN] [1796329355.094081254]: Emergency reason changed from: 'LATCH' to: 'LATCH, STOP'
+open_mower_ros  | [WARN] [1796329355.356707518]: No action found for "Bottom Right (ETH facing to you)", idle/short
+open_mower_ros  | [WARN] [1796329355.356875646]: Active Inputs bitmask: 0
+open_mower_ros  | [WARN] [1796329355.493706453]: Emergency reason changed from: 'LATCH, STOP' to: 'LATCH'
+open_mower_ros  | [WARN] [1796329365.716119063]: Active Inputs bitmask: 1
+open_mower_ros  | [WARN] [1796329365.716166692]: "Top Left (ETH facing to you)" is active
+open_mower_ros  | [WARN] [1796329365.816050297]: Emergency reason changed from: 'LATCH' to: 'LATCH, LIFT'
+open_mower_ros  | [WARN] [1796329366.243757186]: No action found for "Top Left (ETH facing to you)", idle/long
+open_mower_ros  | [WARN] [1796329366.243811352]: Active Inputs bitmask: 0
+open_mower_ros  | [WARN] [1796329366.496045551]: Emergency reason changed from: 'LATCH, LIFT' to: 'LATCH'
+open_mower_ros  | [WARN] [1796329372.710860855]: Active Inputs bitmask: 2
+open_mower_ros  | [WARN] [1796329372.710940706]: "Top Right (ETH facing to you)" is active
+open_mower_ros  | [WARN] [1796329372.839692160]: Emergency reason changed from: 'LATCH' to: 'LATCH, LIFT'
+open_mower_ros  | [WARN] [1796329373.124404143]: No action found for "Top Right (ETH facing to you)", idle/short
+open_mower_ros  | [WARN] [1796329373.124500254]: Emergency reason changed from: 'LATCH, LIFT' to: 'LATCH'
+open_mower_ros  | [WARN] [1796329373.127079184]: Active Inputs bitmask: 0
+```
