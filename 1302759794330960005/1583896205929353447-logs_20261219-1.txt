@@ -1,0 +1,1679 @@
+openmower@openmower:~ $ openmower logs
+app  | ▲ Next.js 16.3.7
+app  | - Local:         http://localhost:3000
+app  | - Network:       http://0.0.0.0:3000
+app  | ✓ Ready in 0ms
+app  | ✓ Running next.config took 6ms
+Mosquitto  | 1797692998: Info: running mosquitto as user: mosquitto.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:34923 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:34923] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:43089 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:43089] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:40601 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:40601] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:35697 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:35697] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:44721 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:44721] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:37647 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:37647] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:42529 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:42529] disconnected: connection closed by client.
+Mosquitto  | 1797693001: New connection from 172.19.0.1:37013 on port 1883.
+Mosquitto  | 1797693001: Client 172.19.0.1 [172.19.0.1:37013] disconnected: connection closed by client.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41530 on port 1883.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41532 on port 1883.
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41530 as auto-2BEC8148-02C4-2A5F-06C9-C5025F75975D (p4, c1, k60).
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41532 as auto-0AD90147-4160-A24F-0970-281C3B77A950 (p4, c1, k60).
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41534 on port 1883.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41544 on port 1883.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41558 on port 1883.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41570 on port 1883.
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41534 as auto-DDE0B4E7-0645-09E7-B937-DF18CA2275F2 (p4, c1, k60).
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41544 as auto-60A3E284-9191-A343-036D-ED3737AE8BAB (p4, c1, k60).
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41558 as auto-B46C2241-1CB1-D3A7-1F36-87C41ED88409 (p4, c1, k60).
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41570 as auto-66A19EEA-24BA-8817-065A-B033EE23E2D4 (p4, c1, k60).
+Mosquitto  | 1797693002: Client auto-66A19EEA-24BA-8817-065A-B033EE23E2D4 [172.19.0.1:41570] disconnected.
+Mosquitto  | 1797693002: New connection from 172.19.0.1:41578 on port 1883.
+Mosquitto  | 1797693002: New client connected from 172.19.0.1:41578 as auto-EFDF260A-B36E-F85F-7BAA-7E55C6BEAD37 (p4, c1, k60).
+Mosquitto  | 1797693002: Client auto-EFDF260A-B36E-F85F-7BAA-7E55C6BEAD37 [172.19.0.1:41578] disconnected.
+Mosquitto  | 1797693003: New connection from 172.19.0.1:44935 on port 1883.
+Mosquitto  | 1797693003: Client 172.19.0.1 [172.19.0.1:44935] disconnected: connection closed by client.
+Mosquitto  | 1797693003: New connection from 172.19.0.1:41592 on port 1883.
+Mosquitto  | 1797693003: New client connected from 172.19.0.1:41592 as auto-7C981B7C-A855-4EB8-4DDC-20991D82C7D3 (p4, c1, k60).
+Mosquitto  | 1797693301: New connection from 172.19.0.1:40369 on port 1883.
+Mosquitto  | 1797693301: Client 172.19.0.1 [172.19.0.1:40369] disconnected: connection closed by client.
+Mosquitto  | 1797693301: New connection from 172.19.0.1:41598 on port 1883.
+Mosquitto  | 1797693301: New client connected from 172.19.0.1:41598 as auto-AC9AAF87-B6C3-E9FA-116A-26E2F8DBF353 (p4, c1, k60).
+Mosquitto  | 1797693302: New connection from 172.19.0.1:41604 on port 1883.
+Mosquitto  | 1797693302: New client connected from 172.19.0.1:41604 as auto-8C06CC43-AFB6-D2EF-3E65-96EC99BB80C8 (p4, c1, k60).
+Mosquitto  | 1797693302: Client auto-8C06CC43-AFB6-D2EF-3E65-96EC99BB80C8 [172.19.0.1:41604] disconnected.
+Mosquitto  | 1797693310: New connection from 172.19.0.1:37242 on port 1883.
+Mosquitto  | 1797693310: New client connected from 172.19.0.1:37242 as xbot_monitoring (p4, c1, k1000).
+Mosquitto  | 1797693311: Client auto-60A3E284-9191-A343-036D-ED3737AE8BAB [172.19.0.1:41544] disconnected.
+Mosquitto  | 1797693311: Client auto-AC9AAF87-B6C3-E9FA-116A-26E2F8DBF353 [172.19.0.1:41598] disconnected.
+Mosquitto  | 1797693311: New connection from 172.19.0.1:48328 on port 1883.
+Mosquitto  | 1797693311: New client connected from 172.19.0.1:48328 as auto-456311B0-6ED6-EED9-0781-87F28BE03CEB (p4, c1, k60).
+Mosquitto  | 1797693312: New connection from 172.19.0.1:48340 on port 1883.
+Mosquitto  | 1797693312: New client connected from 172.19.0.1:48340 as auto-724FFACB-41EF-493E-7911-5832F4F59491 (p4, c1, k60).
+Mosquitto  | 1797693312: Client auto-724FFACB-41EF-493E-7911-5832F4F59491 [172.19.0.1:48340] disconnected.
+Mosquitto  | 1797693312: New connection from 172.19.0.1:48348 on port 1883.
+Mosquitto  | 1797693312: New client connected from 172.19.0.1:48348 as auto-83C74D34-75FE-A035-8E20-33452EF4EC91 (p4, c1, k60).
+Mosquitto  | 1797693312: Client auto-83C74D34-75FE-A035-8E20-33452EF4EC91 [172.19.0.1:48348] disconnected.
+Mosquitto  | 1797693313: Client auto-456311B0-6ED6-EED9-0781-87F28BE03CEB [172.19.0.1:48328] disconnected.
+open_mower_ros  | [WARN] [1797693320.883947994]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693320.984255012]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693320.984987772]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.085649994]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.186049086]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.287555549]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.388224086]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.488348420]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.589058549]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.688977512]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.788993882]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.889194382]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693321.984177345]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693321.989603382]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.089598104]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.189787308]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.265879790]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.366490308]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.466696734]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.567817197]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.667803549]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.768404382]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.868411141]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.969315567]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693322.984151641]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693323.094461659]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.169446474]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.269479030]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.369498067]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.470198067]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.570137659]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.670342492]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.771505770]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.871970585]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.972905066]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693323.984311640]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693324.073673140]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.181864474]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.281913399]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.381905659]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.482135084]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.582725603]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.683224270]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.784097751]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.884883399]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693324.984240510]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693324.985868140]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.086954066]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.162654473]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.263428899]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.364213899]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.464311880]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.565128250]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.665203065]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.766806139]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.866050491]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.966282472]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693325.984240917]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693326.066140046]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.177261658]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.278946195]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.379464343]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.479951861]: >>> invalid gnssFix - dropping message
+Mosquitto       | 1797693330: New connection from 172.19.0.1:39497 on port 1883.
+Mosquitto       | 1797693330: Client 172.19.0.1 [172.19.0.1:39497] disconnected: connection closed by client.
+open_mower_ros  | [WARN] [1797693326.580123287]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.680136898]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.780361805]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.880760453]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.981991213]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693326.984172787]: Firmware version unknown: MetaService not connected. If this persists, the firmware is likely outdated. Please do an `openmower update-firmware`. Motors disabled.
+open_mower_ros  | [WARN] [1797693327.081967731]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.182530472]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.283260268]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.383669416]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.483683027]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.559085712]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.684260657]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.760149434]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.860356175]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693327.961857842]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.087371879]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.163456212]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.264456471]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.365004286]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.465106656]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.565909786]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.665911952]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.765914804]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.865864730]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693328.966394526]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.091411656]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.167309822]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.267858563]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.368026470]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.468569933]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.568554989]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.668640174]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.768663304]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.868642433]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693329.968670507]: >>> invalid gnssFix - dropping message
+open_mower_ros  | [WARN] [1797693330.068639748]: >>> invalid gnssFix - dropping message
+Mosquitto       | 1797693360: New connection from 172.19.0.1:44613 on port 1883.
+Mosquitto       | 1797693360: Client 172.19.0.1 [172.19.0.1:44613] disconnected: connection closed by client.
+Mosquitto       | 1797693361: New connection from 172.19.0.1:34536 on port 1883.
+Mosquitto       | 1797693361: New client connected from 172.19.0.1:34536 as auto-D65E7987-36B5-A409-54BC-3D3CC8A32667 (p4, c1, k60).
+Mosquitto       | 1797693361: Client auto-D65E7987-36B5-A409-54BC-3D3CC8A32667 [172.19.0.1:34536] disconnected.
+Mosquitto       | 1797693365: New connection from 172.19.0.1:41849 on port 1883.
+Mosquitto       | 1797693365: Client 172.19.0.1 [172.19.0.1:41849] disconnected: connection closed by client.
+Mosquitto       | 1797693378: New connection from 172.19.0.1:36423 on port 1883.
+Mosquitto       | 1797693378: Client 172.19.0.1 [172.19.0.1:36423] disconnected: connection closed by client.
+Mosquitto       | 1797693378: New connection from 172.19.0.1:44840 on port 1883.
+Mosquitto       | 1797693378: New client connected from 172.19.0.1:44840 as auto-4F821F6C-A40F-7BF4-F0C2-EEB378F8BBE5 (p4, c1, k60).
+Mosquitto       | 1797693379: New connection from 172.19.0.1:44852 on port 1883.
+Mosquitto       | 1797693379: New client connected from 172.19.0.1:44852 as auto-1A696323-78BE-56D4-CFBC-E226F9E97E0E (p4, c1, k60).
+Mosquitto       | 1797693379: Client auto-1A696323-78BE-56D4-CFBC-E226F9E97E0E [172.19.0.1:44852] disconnected.
+Mosquitto       | 1797693380: Client auto-4F821F6C-A40F-7BF4-F0C2-EEB378F8BBE5 [172.19.0.1:44840] disconnected.
+Mosquitto       | 1797693380: New connection from 172.19.0.1:44854 on port 1883.
+Mosquitto       | 1797693380: New client connected from 172.19.0.1:44854 as auto-FDF801BC-54E3-8894-0662-42643736BA00 (p4, c1, k60).
+Mosquitto       | 1797693381: New connection from 172.19.0.1:44864 on port 1883.
+Mosquitto       | 1797693381: New client connected from 172.19.0.1:44864 as auto-4CD3109D-D71A-1514-6546-9F6B3AB18EBD (p4, c1, k60).
+Mosquitto       | 1797693381: Client auto-4CD3109D-D71A-1514-6546-9F6B3AB18EBD [172.19.0.1:44864] disconnected.
+Mosquitto       | 1797693382: Client auto-FDF801BC-54E3-8894-0662-42643736BA00 [172.19.0.1:44854] disconnected.
+Mosquitto       | 1797693400: New connection from 172.19.0.1:42465 on port 1883.
+Mosquitto       | 1797693400: Client 172.19.0.1 [172.19.0.1:42465] disconnected: connection closed by client.
+Mosquitto       | 1797693423: New connection from 172.19.0.1:39620 on port 1883.
+Mosquitto       | 1797693423: New client connected from 172.19.0.1:39620 as auto-36DBF42D-F7A2-541E-3435-A5465A99EA68 (p4, c1, k60).
+Mosquitto       | 1797693423: Client auto-36DBF42D-F7A2-541E-3435-A5465A99EA68 [172.19.0.1:39620] disconnected.
+Mosquitto       | 1797693425: New connection from 172.19.0.1:43083 on port 1883.
+Mosquitto       | 1797693425: Client 172.19.0.1 [172.19.0.1:43083] disconnected: connection closed by client.
+Mosquitto       | 1797693435: New connection from 172.19.0.1:46389 on port 1883.
+Mosquitto       | 1797693435: Client 172.19.0.1 [172.19.0.1:46389] disconnected: connection closed by client.
+Mosquitto       | 1797693447: New connection from 172.19.0.1:43999 on port 1883.
+Mosquitto       | 1797693447: Client 172.19.0.1 [172.19.0.1:43999] disconnected: connection closed by client.
+Mosquitto       | 1797693447: New connection from 172.19.0.1:44084 on port 1883.
+Mosquitto       | 1797693447: New client connected from 172.19.0.1:44084 as auto-DF679237-DAAB-1145-0C73-E9E5AEA3F55D (p4, c1, k60).
+Mosquitto       | 1797693448: New connection from 172.19.0.1:44086 on port 1883.
+Mosquitto       | 1797693448: New client connected from 172.19.0.1:44086 as auto-757641C9-ECE3-B266-0C49-0AF159A15767 (p4, c1, k60).
+Mosquitto       | 1797693448: Client auto-757641C9-ECE3-B266-0C49-0AF159A15767 [172.19.0.1:44086] disconnected.
+Mosquitto       | 1797693448: Client auto-DF679237-DAAB-1145-0C73-E9E5AEA3F55D [172.19.0.1:44084] disconnected.
+Mosquitto       | 1797693448: New connection from 172.19.0.1:44094 on port 1883.
+Mosquitto       | 1797693448: New client connected from 172.19.0.1:44094 as auto-9E22EDF2-A0AE-B355-A0AA-5481C5890731 (p4, c1, k60).
+Mosquitto       | 1797693450: New connection from 172.19.0.1:44098 on port 1883.
+Mosquitto       | 1797693450: New client connected from 172.19.0.1:44098 as auto-A70F8763-571B-194A-2387-EFBCAE03B017 (p4, c1, k60).
+Mosquitto       | 1797693450: Client auto-A70F8763-571B-194A-2387-EFBCAE03B017 [172.19.0.1:44098] disconnected.
+Mosquitto       | 1797693451: Client auto-9E22EDF2-A0AE-B355-A0AA-5481C5890731 [172.19.0.1:44094] disconnected.
+Mosquitto       | 1797693470: New connection from 172.19.0.1:36829 on port 1883.
+Mosquitto       | 1797693470: Client 172.19.0.1 [172.19.0.1:36829] disconnected: connection closed by client.
+Mosquitto       | 1797693485: New connection from 172.19.0.1:56640 on port 1883.
+Mosquitto       | 1797693485: New client connected from 172.19.0.1:56640 as auto-9D70C398-6A1E-E007-394C-6DC481C54F5D (p4, c1, k60).
+Mosquitto       | 1797693485: Client auto-9D70C398-6A1E-E007-394C-6DC481C54F5D [172.19.0.1:56640] disconnected.
+Mosquitto       | 1797693490: New connection from 172.19.0.1:33265 on port 1883.
+Mosquitto       | 1797693490: Client 172.19.0.1 [172.19.0.1:33265] disconnected: connection closed by client.
+Mosquitto       | 1797693505: New connection from 172.19.0.1:34435 on port 1883.
+Mosquitto       | 1797693505: Client 172.19.0.1 [172.19.0.1:34435] disconnected: connection closed by client.
+Mosquitto       | 1797693516: New connection from 172.19.0.1:34157 on port 1883.
+Mosquitto       | 1797693516: Client 172.19.0.1 [172.19.0.1:34157] disconnected: connection closed by client.
+Mosquitto       | 1797693516: New connection from 172.19.0.1:34910 on port 1883.
+Mosquitto       | 1797693516: New client connected from 172.19.0.1:34910 as auto-D2DB7EAB-CA3D-E713-64B2-61A5E58D43A7 (p4, c1, k60).
+Mosquitto       | 1797693517: New connection from 172.19.0.1:40072 on port 1883.
+Mosquitto       | 1797693517: New client connected from 172.19.0.1:40072 as auto-1EB9E7DA-020F-0F08-8314-9E7C4DD1A8B1 (p4, c1, k60).
+Mosquitto       | 1797693517: Client auto-1EB9E7DA-020F-0F08-8314-9E7C4DD1A8B1 [172.19.0.1:40072] disconnected.
+Mosquitto       | 1797693517: Client auto-D2DB7EAB-CA3D-E713-64B2-61A5E58D43A7 [172.19.0.1:34910] disconnected.
+Mosquitto       | 1797693517: New connection from 172.19.0.1:40086 on port 1883.
+Mosquitto       | 1797693517: New client connected from 172.19.0.1:40086 as auto-42A5C041-CD71-80F6-6C5F-12AA211D7335 (p4, c1, k60).
+Mosquitto       | 1797693518: New connection from 172.19.0.1:40094 on port 1883.
+Mosquitto       | 1797693518: New client connected from 172.19.0.1:40094 as auto-A499B212-184F-9DB6-590E-BC1444382062 (p4, c1, k60).
+Mosquitto       | 1797693518: Client auto-A499B212-184F-9DB6-590E-BC1444382062 [172.19.0.1:40094] disconnected.
+Mosquitto       | 1797693519: Client auto-42A5C041-CD71-80F6-6C5F-12AA211D7335 [172.19.0.1:40086] disconnected.
+Mosquitto       | 1797693540: New connection from 172.19.0.1:39385 on port 1883.
+Mosquitto       | 1797693540: Client 172.19.0.1 [172.19.0.1:39385] disconnected: connection closed by client.
+Mosquitto       | 1797693547: New connection from 172.19.0.1:60554 on port 1883.
+Mosquitto       | 1797693547: New client connected from 172.19.0.1:60554 as auto-6FFA1EDD-CACC-AE33-9723-A56916361DBA (p4, c1, k60).
+Mosquitto       | 1797693547: Client auto-6FFA1EDD-CACC-AE33-9723-A56916361DBA [172.19.0.1:60554] disconnected.
+Mosquitto       | 1797693555: New connection from 172.19.0.1:40515 on port 1883.
+Mosquitto       | 1797693555: Client 172.19.0.1 [172.19.0.1:40515] disconnected: connection closed by client.
+Mosquitto       | 1797693575: New connection from 172.19.0.1:38337 on port 1883.
+Mosquitto       | 1797693575: Client 172.19.0.1 [172.19.0.1:38337] disconnected: connection closed by client.
+Mosquitto       | 1797693584: New connection from 172.19.0.1:35755 on port 1883.
+Mosquitto       | 1797693584: Client 172.19.0.1 [172.19.0.1:35755] disconnected: connection closed by client.
+Mosquitto       | 1797693584: New connection from 172.19.0.1:58220 on port 1883.
+Mosquitto       | 1797693584: New client connected from 172.19.0.1:58220 as auto-0FBE7E98-E6CF-1DD4-FEA8-DE65D972660C (p4, c1, k60).
+Mosquitto       | 1797693585: New connection from 172.19.0.1:58236 on port 1883.
+Mosquitto       | 1797693585: New client connected from 172.19.0.1:58236 as auto-80ACFB7F-EDC6-3E03-5401-6FFA12D7B81B (p4, c1, k60).
+Mosquitto       | 1797693585: Client auto-80ACFB7F-EDC6-3E03-5401-6FFA12D7B81B [172.19.0.1:58236] disconnected.
+Mosquitto       | 1797693586: Client auto-0FBE7E98-E6CF-1DD4-FEA8-DE65D972660C [172.19.0.1:58220] disconnected.
+Mosquitto       | 1797693586: New connection from 172.19.0.1:58238 on port 1883.
+Mosquitto       | 1797693586: New client connected from 172.19.0.1:58238 as auto-25A2C6A6-4E27-F089-C89E-4704EF19FC05 (p4, c1, k60).
+Mosquitto       | 1797693587: New connection from 172.19.0.1:42274 on port 1883.
+Mosquitto       | 1797693587: New client connected from 172.19.0.1:42274 as auto-BDDA0FD1-9DFB-2DFD-A020-1809C6251E50 (p4, c1, k60).
+Mosquitto       | 1797693587: Client auto-BDDA0FD1-9DFB-2DFD-A020-1809C6251E50 [172.19.0.1:42274] disconnected.
+Mosquitto       | 1797693587: Client auto-25A2C6A6-4E27-F089-C89E-4704EF19FC05 [172.19.0.1:58238] disconnected.
+Mosquitto       | 1797693609: New connection from 172.19.0.1:34864 on port 1883.
+Mosquitto       | 1797693609: New client connected from 172.19.0.1:34864 as auto-0200AB85-C0F2-2173-7350-190874B2D443 (p4, c1, k60).
+Mosquitto       | 1797693609: Client auto-0200AB85-C0F2-2173-7350-190874B2D443 [172.19.0.1:34864] disconnected.
+Mosquitto       | 1797693610: New connection from 172.19.0.1:35447 on port 1883.
+Mosquitto       | 1797693610: Client 172.19.0.1 [172.19.0.1:35447] disconnected: connection closed by client.
+Mosquitto       | 1797693617: New connection from 172.19.0.1:42109 on port 1883.
+Mosquitto       | 1797693617: Client 172.19.0.1 [172.19.0.1:42109] disconnected: connection closed by client.
+Mosquitto       | 1797693617: New connection from 172.19.0.1:56972 on port 1883.
+Mosquitto       | 1797693617: New client connected from 172.19.0.1:56972 as auto-B8487639-3575-F3C8-259D-844759C4F4B1 (p4, c1, k60).
+Mosquitto       | 1797693618: New connection from 172.19.0.1:56974 on port 1883.
+Mosquitto       | 1797693618: New client connected from 172.19.0.1:56974 as auto-1FCE2A76-AED0-B620-C27B-48FC89367617 (p4, c1, k60).
+Mosquitto       | 1797693618: Client auto-1FCE2A76-AED0-B620-C27B-48FC89367617 [172.19.0.1:56974] disconnected.
+Mosquitto       | 1797693618: Client auto-B8487639-3575-F3C8-259D-844759C4F4B1 [172.19.0.1:56972] disconnected.
+Mosquitto       | 1797693618: New connection from 172.19.0.1:56982 on port 1883.
+Mosquitto       | 1797693618: New client connected from 172.19.0.1:56982 as auto-FD4CE467-A8CB-BC4C-FFD1-DA04D3ABCEA9 (p4, c1, k60).
+Mosquitto       | 1797693618: Client auto-FD4CE467-A8CB-BC4C-FFD1-DA04D3ABCEA9 [172.19.0.1:56982] disconnected.
+Mosquitto       | 1797693620: New connection from 172.19.0.1:37563 on port 1883.
+Mosquitto       | 1797693620: Client 172.19.0.1 [172.19.0.1:37563] disconnected: connection closed by client.
+Mosquitto       | 1797693645: New connection from 172.19.0.1:40257 on port 1883.
+Mosquitto       | 1797693645: Client 172.19.0.1 [172.19.0.1:40257] disconnected: connection closed by client.
+Mosquitto       | 1797693652: New connection from 172.19.0.1:44325 on port 1883.
+Mosquitto       | 1797693652: Client 172.19.0.1 [172.19.0.1:44325] disconnected: connection closed by client.
+Mosquitto       | 1797693652: New connection from 172.19.0.1:59360 on port 1883.
+Mosquitto       | 1797693652: New client connected from 172.19.0.1:59360 as auto-24CEF558-1FC2-6735-D314-52B23D4A5380 (p4, c1, k60).
+Mosquitto       | 1797693653: New connection from 172.19.0.1:59364 on port 1883.
+Mosquitto       | 1797693653: New client connected from 172.19.0.1:59364 as auto-86982979-E6D0-314B-B697-2ADBA3D7B467 (p4, c1, k60).
+Mosquitto       | 1797693653: Client auto-86982979-E6D0-314B-B697-2ADBA3D7B467 [172.19.0.1:59364] disconnected.
+Mosquitto       | 1797693654: Client auto-24CEF558-1FC2-6735-D314-52B23D4A5380 [172.19.0.1:59360] disconnected.
+Mosquitto       | 1797693654: New connection from 172.19.0.1:59380 on port 1883.
+Mosquitto       | 1797693654: New client connected from 172.19.0.1:59380 as auto-36AD6A3D-BA69-1E32-0619-D08BBA60C79B (p4, c1, k60).
+Mosquitto       | 1797693655: New connection from 172.19.0.1:59388 on port 1883.
+Mosquitto       | 1797693655: New client connected from 172.19.0.1:59388 as auto-388DD6DA-036B-3D70-39A2-269F5C466574 (p4, c1, k60).
+Mosquitto       | 1797693655: Client auto-388DD6DA-036B-3D70-39A2-269F5C466574 [172.19.0.1:59388] disconnected.
+Mosquitto       | 1797693655: Client auto-36AD6A3D-BA69-1E32-0619-D08BBA60C79B [172.19.0.1:59380] disconnected.
+Mosquitto       | 1797693671: New connection from 172.19.0.1:44870 on port 1883.
+Mosquitto       | 1797693671: New client connected from 172.19.0.1:44870 as auto-7444FAA7-E005-EC0B-0A8A-6CCC39FB5B5F (p4, c1, k60).
+Mosquitto       | 1797693671: Client auto-7444FAA7-E005-EC0B-0A8A-6CCC39FB5B5F [172.19.0.1:44870] disconnected.
+Mosquitto       | 1797693680: New connection from 172.19.0.1:43173 on port 1883.
+Mosquitto       | 1797693680: Client 172.19.0.1 [172.19.0.1:43173] disconnected: connection closed by client.
+Mosquitto       | 1797693685: New connection from 172.19.0.1:37741 on port 1883.
+Mosquitto       | 1797693685: Client 172.19.0.1 [172.19.0.1:37741] disconnected: connection closed by client.
+Mosquitto       | 1797693715: New connection from 172.19.0.1:42331 on port 1883.
+Mosquitto       | 1797693715: Client 172.19.0.1 [172.19.0.1:42331] disconnected: connection closed by client.
+Mosquitto       | 1797693720: New connection from 172.19.0.1:39767 on port 1883.
+Mosquitto       | 1797693720: Client 172.19.0.1 [172.19.0.1:39767] disconnected: connection closed by client.
+Mosquitto       | 1797693720: New connection from 172.19.0.1:41630 on port 1883.
+Mosquitto       | 1797693720: New client connected from 172.19.0.1:41630 as auto-061422C7-24E7-FC6F-8D2C-D0E27B8E6A8B (p4, c1, k60).
+Mosquitto       | 1797693721: New connection from 172.19.0.1:41642 on port 1883.
+Mosquitto       | 1797693721: New client connected from 172.19.0.1:41642 as auto-15062463-6DD0-D3B8-15F9-AADEA877A6B0 (p4, c1, k60).
+Mosquitto       | 1797693721: Client auto-15062463-6DD0-D3B8-15F9-AADEA877A6B0 [172.19.0.1:41642] disconnected.
+Mosquitto       | 1797693722: Client auto-061422C7-24E7-FC6F-8D2C-D0E27B8E6A8B [172.19.0.1:41630] disconnected.
+Mosquitto       | 1797693722: New connection from 172.19.0.1:41656 on port 1883.
+Mosquitto       | 1797693722: New client connected from 172.19.0.1:41656 as auto-3A5B3C30-2868-935E-7AC9-FC0348FDA9C9 (p4, c1, k60).
+Mosquitto       | 1797693723: New connection from 172.19.0.1:41658 on port 1883.
+Mosquitto       | 1797693723: New client connected from 172.19.0.1:41658 as auto-9FC8D604-299A-DE22-CC9E-162C77301C2E (p4, c1, k60).
+Mosquitto       | 1797693723: Client auto-9FC8D604-299A-DE22-CC9E-162C77301C2E [172.19.0.1:41658] disconnected.
+Mosquitto       | 1797693723: Client auto-3A5B3C30-2868-935E-7AC9-FC0348FDA9C9 [172.19.0.1:41656] disconnected.
+Mosquitto       | 1797693733: New connection from 172.19.0.1:59604 on port 1883.
+Mosquitto       | 1797693733: New client connected from 172.19.0.1:59604 as auto-4510B1F1-76D0-EF73-69BB-5F76CF6BB85D (p4, c1, k60).
+Mosquitto       | 1797693733: Client auto-4510B1F1-76D0-EF73-69BB-5F76CF6BB85D [172.19.0.1:59604] disconnected.
+Mosquitto       | 1797693750: New connection from 172.19.0.1:37479 on port 1883.
+Mosquitto       | 1797693750: Client 172.19.0.1 [172.19.0.1:37479] disconnected: connection closed by client.
+Mosquitto       | 1797693750: New connection from 172.19.0.1:37893 on port 1883.
+Mosquitto       | 1797693750: Client 172.19.0.1 [172.19.0.1:37893] disconnected: connection closed by client.
+Mosquitto       | 1797693785: New connection from 172.19.0.1:38151 on port 1883.
+Mosquitto       | 1797693785: Client 172.19.0.1 [172.19.0.1:38151] disconnected: connection closed by client.
+Mosquitto       | 1797693788: New connection from 172.19.0.1:43431 on port 1883.
+Mosquitto       | 1797693788: Client 172.19.0.1 [172.19.0.1:43431] disconnected: connection closed by client.
+Mosquitto       | 1797693788: New connection from 172.19.0.1:54676 on port 1883.
+Mosquitto       | 1797693788: New client connected from 172.19.0.1:54676 as auto-F0D84D4B-087E-88BB-FE44-2549BA8445B8 (p4, c1, k60).
+Mosquitto       | 1797693789: New connection from 172.19.0.1:54678 on port 1883.
+Mosquitto       | 1797693789: New client connected from 172.19.0.1:54678 as auto-59AE0289-9D09-E541-1DD0-562AD5632213 (p4, c1, k60).
+Mosquitto       | 1797693789: Client auto-59AE0289-9D09-E541-1DD0-562AD5632213 [172.19.0.1:54678] disconnected.
+Mosquitto       | 1797693790: Client auto-F0D84D4B-087E-88BB-FE44-2549BA8445B8 [172.19.0.1:54676] disconnected.
+Mosquitto       | 1797693790: New connection from 172.19.0.1:54692 on port 1883.
+Mosquitto       | 1797693790: New client connected from 172.19.0.1:54692 as auto-4B296E86-A689-A498-AA71-884C4788A329 (p4, c1, k60).
+Mosquitto       | 1797693791: New connection from 172.19.0.1:54704 on port 1883.
+Mosquitto       | 1797693791: New client connected from 172.19.0.1:54704 as auto-40B6BA9B-5EE0-1116-BCB9-5CE45E7126CD (p4, c1, k60).
+Mosquitto       | 1797693791: Client auto-40B6BA9B-5EE0-1116-BCB9-5CE45E7126CD [172.19.0.1:54704] disconnected.
+Mosquitto       | 1797693791: Client auto-4B296E86-A689-A498-AA71-884C4788A329 [172.19.0.1:54692] disconnected.
+Mosquitto       | 1797693795: New connection from 172.19.0.1:52480 on port 1883.
+Mosquitto       | 1797693795: New client connected from 172.19.0.1:52480 as auto-4C7183E3-C747-EB81-A48D-2210DBEE5E6F (p4, c1, k60).
+Mosquitto       | 1797693795: Client auto-4C7183E3-C747-EB81-A48D-2210DBEE5E6F [172.19.0.1:52480] disconnected.
+Mosquitto       | 1797693815: New connection from 172.19.0.1:36917 on port 1883.
+Mosquitto       | 1797693815: Client 172.19.0.1 [172.19.0.1:36917] disconnected: connection closed by client.
+Mosquitto       | 1797693820: New connection from 172.19.0.1:40619 on port 1883.
+Mosquitto       | 1797693820: Client 172.19.0.1 [172.19.0.1:40619] disconnected: connection closed by client.
+Mosquitto       | 1797693855: New connection from 172.19.0.1:42289 on port 1883.
+Mosquitto       | 1797693855: Client 172.19.0.1 [172.19.0.1:42289] disconnected: connection closed by client.
+Mosquitto       | 1797693856: New connection from 172.19.0.1:36175 on port 1883.
+Mosquitto       | 1797693856: Client 172.19.0.1 [172.19.0.1:36175] disconnected: connection closed by client.
+Mosquitto       | 1797693856: New connection from 172.19.0.1:38030 on port 1883.
+Mosquitto       | 1797693856: New client connected from 172.19.0.1:38030 as auto-6D5BAB17-036C-AD72-F136-A701F2592185 (p4, c1, k60).
+Mosquitto       | 1797693857: New connection from 172.19.0.1:52154 on port 1883.
+Mosquitto       | 1797693857: New client connected from 172.19.0.1:52154 as auto-5C4DE3D9-CDC7-9F37-F41E-B4FA62CE2498 (p4, c1, k60).
+Mosquitto       | 1797693857: New connection from 172.19.0.1:38042 on port 1883.
+Mosquitto       | 1797693857: New client connected from 172.19.0.1:38042 as auto-89030E40-553D-4A05-AB5A-9E659F911C3E (p4, c1, k60).
+Mosquitto       | 1797693857: Client auto-89030E40-553D-4A05-AB5A-9E659F911C3E [172.19.0.1:38042] disconnected.
+Mosquitto       | 1797693857: Client auto-6D5BAB17-036C-AD72-F136-A701F2592185 [172.19.0.1:38030] disconnected.
+Mosquitto       | 1797693857: New connection from 172.19.0.1:38044 on port 1883.
+Mosquitto       | 1797693857: New client connected from 172.19.0.1:38044 as auto-6A3F55B7-DA29-CFD6-3D7F-98E2DAB2AB87 (p4, c1, k60).
+Mosquitto       | 1797693857: Client auto-5C4DE3D9-CDC7-9F37-F41E-B4FA62CE2498 [172.19.0.1:52154] disconnected.
+Mosquitto       | 1797693858: New connection from 172.19.0.1:38052 on port 1883.
+Mosquitto       | 1797693858: New client connected from 172.19.0.1:38052 as auto-14841E3C-AF36-2CCE-435F-F28FBF033A1A (p4, c1, k60).
+Mosquitto       | 1797693858: Client auto-14841E3C-AF36-2CCE-435F-F28FBF033A1A [172.19.0.1:38052] disconnected.
+Mosquitto       | 1797693859: Client auto-6A3F55B7-DA29-CFD6-3D7F-98E2DAB2AB87 [172.19.0.1:38044] disconnected.
+Mosquitto       | 1797693880: New connection from 172.19.0.1:45267 on port 1883.
+Mosquitto       | 1797693880: Client 172.19.0.1 [172.19.0.1:45267] disconnected: connection closed by client.
+Mosquitto       | 1797693890: New connection from 172.19.0.1:39805 on port 1883.
+Mosquitto       | 1797693890: Client 172.19.0.1 [172.19.0.1:39805] disconnected: connection closed by client.
+Mosquitto       | 1797693919: New connection from 172.19.0.1:43738 on port 1883.
+Mosquitto       | 1797693919: New client connected from 172.19.0.1:43738 as auto-9BABAEAC-F731-2A30-6344-A6433A80446F (p4, c1, k60).
+Mosquitto       | 1797693919: Client auto-9BABAEAC-F731-2A30-6344-A6433A80446F [172.19.0.1:43738] disconnected.
+Mosquitto       | 1797693924: New connection from 172.19.0.1:46123 on port 1883.
+Mosquitto       | 1797693924: Client 172.19.0.1 [172.19.0.1:46123] disconnected: connection closed by client.
+Mosquitto       | 1797693924: New connection from 172.19.0.1:42752 on port 1883.
+Mosquitto       | 1797693924: New client connected from 172.19.0.1:42752 as auto-ED3342A7-B81B-E753-0C6F-E1EA3983E534 (p4, c1, k60).
+Mosquitto       | 1797693925: New connection from 172.19.0.1:42756 on port 1883.
+Mosquitto       | 1797693925: New client connected from 172.19.0.1:42756 as auto-8409B0E8-C283-EB89-40AA-4033C1A3C1F5 (p4, c1, k60).
+Mosquitto       | 1797693925: Client auto-8409B0E8-C283-EB89-40AA-4033C1A3C1F5 [172.19.0.1:42756] disconnected.
+Mosquitto       | 1797693925: New connection from 172.19.0.1:38419 on port 1883.
+Mosquitto       | 1797693925: Client 172.19.0.1 [172.19.0.1:38419] disconnected: connection closed by client.
+Mosquitto       | 1797693926: Client auto-ED3342A7-B81B-E753-0C6F-E1EA3983E534 [172.19.0.1:42752] disconnected.
+Mosquitto       | 1797693926: New connection from 172.19.0.1:50394 on port 1883.
+Mosquitto       | 1797693926: New client connected from 172.19.0.1:50394 as auto-84149066-3DAB-FEAB-CC33-A3924CCC26AE (p4, c1, k60).
+Mosquitto       | 1797693927: New connection from 172.19.0.1:50404 on port 1883.
+Mosquitto       | 1797693927: New client connected from 172.19.0.1:50404 as auto-0CE5DE89-6A24-80FF-719B-071658ABDCF1 (p4, c1, k60).
+Mosquitto       | 1797693927: Client auto-0CE5DE89-6A24-80FF-719B-071658ABDCF1 [172.19.0.1:50404] disconnected.
+Mosquitto       | 1797693927: Client auto-84149066-3DAB-FEAB-CC33-A3924CCC26AE [172.19.0.1:50394] disconnected.
+Mosquitto       | 1797693944: New connection from 172.19.0.1:43741 on port 1883.
+Mosquitto       | 1797693944: Client 172.19.0.1 [172.19.0.1:43741] disconnected: connection closed by client.
+Mosquitto       | 1797693944: New connection from 172.19.0.1:51360 on port 1883.
+Mosquitto       | 1797693944: New client connected from 172.19.0.1:51360 as auto-D4C60A9C-ABF4-E32C-F8AF-1EC36ECC3784 (p4, c1, k60).
+Mosquitto       | 1797693944: Client auto-D4C60A9C-ABF4-E32C-F8AF-1EC36ECC3784 [172.19.0.1:51360] disconnected.
+Mosquitto       | 1797693945: New connection from 172.19.0.1:43029 on port 1883.
+Mosquitto       | 1797693945: Client 172.19.0.1 [172.19.0.1:43029] disconnected: connection closed by client.
+Mosquitto       | 1797693960: New connection from 172.19.0.1:33867 on port 1883.
+Mosquitto       | 1797693960: Client 172.19.0.1 [172.19.0.1:33867] disconnected: connection closed by client.
+Mosquitto       | 1797693981: New connection from 172.19.0.1:51846 on port 1883.
+Mosquitto       | 1797693981: New client connected from 172.19.0.1:51846 as auto-61F4D472-B708-3EC0-5293-CAC9FEE323B2 (p4, c1, k60).
+Mosquitto       | 1797693981: Client auto-61F4D472-B708-3EC0-5293-CAC9FEE323B2 [172.19.0.1:51846] disconnected.
+Mosquitto       | 1797693992: New connection from 172.19.0.1:35327 on port 1883.
+Mosquitto       | 1797693992: Client 172.19.0.1 [172.19.0.1:35327] disconnected: connection closed by client.
+Mosquitto       | 1797693992: New connection from 172.19.0.1:50508 on port 1883.
+Mosquitto       | 1797693992: New client connected from 172.19.0.1:50508 as auto-5305F9EC-F675-6B72-E372-19A3A6568303 (p4, c1, k60).
+Mosquitto       | 1797693993: New connection from 172.19.0.1:50514 on port 1883.
+Mosquitto       | 1797693993: New client connected from 172.19.0.1:50514 as auto-55D68F3A-21D3-CD0E-AA4F-22691E352051 (p4, c1, k60).
+Mosquitto       | 1797693993: Client auto-55D68F3A-21D3-CD0E-AA4F-22691E352051 [172.19.0.1:50514] disconnected.
+Mosquitto       | 1797693993: Client auto-5305F9EC-F675-6B72-E372-19A3A6568303 [172.19.0.1:50508] disconnected.
+Mosquitto       | 1797693993: New connection from 172.19.0.1:50528 on port 1883.
+Mosquitto       | 1797693993: New client connected from 172.19.0.1:50528 as auto-E13640AC-0BD6-F272-0AC0-0AD03EB1D9BF (p4, c1, k60).
+Mosquitto       | 1797693994: New connection from 172.19.0.1:50538 on port 1883.
+Mosquitto       | 1797693994: New client connected from 172.19.0.1:50538 as auto-2154C5C9-354B-E286-DD19-4AE0C9D61F06 (p4, c1, k60).
+Mosquitto       | 1797693994: Client auto-2154C5C9-354B-E286-DD19-4AE0C9D61F06 [172.19.0.1:50538] disconnected.
+Mosquitto       | 1797693995: Client auto-E13640AC-0BD6-F272-0AC0-0AD03EB1D9BF [172.19.0.1:50528] disconnected.
+Mosquitto       | 1797693996: New connection from 172.19.0.1:45121 on port 1883.
+Mosquitto       | 1797693996: Client 172.19.0.1 [172.19.0.1:45121] disconnected: connection closed by client.
+Mosquitto       | 1797694010: New connection from 172.19.0.1:35969 on port 1883.
+Mosquitto       | 1797694010: Client 172.19.0.1 [172.19.0.1:35969] disconnected: connection closed by client.
+Mosquitto       | 1797694031: New connection from 172.19.0.1:40367 on port 1883.
+Mosquitto       | 1797694031: Client 172.19.0.1 [172.19.0.1:40367] disconnected: connection closed by client.
+Mosquitto       | 1797694043: New connection from 172.19.0.1:35228 on port 1883.
+Mosquitto       | 1797694043: New client connected from 172.19.0.1:35228 as auto-7B02B62A-8C82-B9BC-810A-D8E23A662C18 (p4, c1, k60).
+Mosquitto       | 1797694043: Client auto-7B02B62A-8C82-B9BC-810A-D8E23A662C18 [172.19.0.1:35228] disconnected.
+Mosquitto       | 1797694060: New connection from 172.19.0.1:46601 on port 1883.
+Mosquitto       | 1797694060: Client 172.19.0.1 [172.19.0.1:46601] disconnected: connection closed by client.
+Mosquitto       | 1797694060: New connection from 172.19.0.1:42418 on port 1883.
+Mosquitto       | 1797694060: New client connected from 172.19.0.1:42418 as auto-9CA221D1-7117-D17E-B612-FADC2E55818E (p4, c1, k60).
+Mosquitto       | 1797694061: New connection from 172.19.0.1:42426 on port 1883.
+Mosquitto       | 1797694061: New client connected from 172.19.0.1:42426 as auto-D1384104-5316-D0DA-E642-A091A58743DF (p4, c1, k60).
+Mosquitto       | 1797694061: Client auto-D1384104-5316-D0DA-E642-A091A58743DF [172.19.0.1:42426] disconnected.
+Mosquitto       | 1797694062: Client auto-9CA221D1-7117-D17E-B612-FADC2E55818E [172.19.0.1:42418] disconnected.
+Mosquitto       | 1797694062: New connection from 172.19.0.1:42438 on port 1883.
+Mosquitto       | 1797694062: New client connected from 172.19.0.1:42438 as auto-EFABEA79-675E-6296-3E20-5510FF0286E8 (p4, c1, k60).
+Mosquitto       | 1797694063: New connection from 172.19.0.1:42450 on port 1883.
+Mosquitto       | 1797694063: New client connected from 172.19.0.1:42450 as auto-02898767-9225-AD2B-4B5C-9ABFCF083BA4 (p4, c1, k60).
+Mosquitto       | 1797694063: Client auto-02898767-9225-AD2B-4B5C-9ABFCF083BA4 [172.19.0.1:42450] disconnected.
+Mosquitto       | 1797694063: Client auto-EFABEA79-675E-6296-3E20-5510FF0286E8 [172.19.0.1:42438] disconnected.
+Mosquitto       | 1797694066: New connection from 172.19.0.1:33005 on port 1883.
+Mosquitto       | 1797694066: Client 172.19.0.1 [172.19.0.1:33005] disconnected: connection closed by client.
+Mosquitto       | 1797694075: New connection from 172.19.0.1:44155 on port 1883.
+Mosquitto       | 1797694075: Client 172.19.0.1 [172.19.0.1:44155] disconnected: connection closed by client.
+Mosquitto       | 1797694101: New connection from 172.19.0.1:44607 on port 1883.
+Mosquitto       | 1797694101: Client 172.19.0.1 [172.19.0.1:44607] disconnected: connection closed by client.
+Mosquitto       | 1797694105: New connection from 172.19.0.1:42606 on port 1883.
+Mosquitto       | 1797694105: New client connected from 172.19.0.1:42606 as auto-84721D78-3C1D-375B-A04C-D9C056CD6576 (p4, c1, k60).
+Mosquitto       | 1797694105: Client auto-84721D78-3C1D-375B-A04C-D9C056CD6576 [172.19.0.1:42606] disconnected.
+Mosquitto       | 1797694128: New connection from 172.19.0.1:40103 on port 1883.
+Mosquitto       | 1797694128: Client 172.19.0.1 [172.19.0.1:40103] disconnected: connection closed by client.
+Mosquitto       | 1797694128: New connection from 172.19.0.1:59372 on port 1883.
+Mosquitto       | 1797694128: New client connected from 172.19.0.1:59372 as auto-E5A7922D-C16D-CF42-7C20-259A7A005685 (p4, c1, k60).
+Mosquitto       | 1797694129: New connection from 172.19.0.1:59388 on port 1883.
+Mosquitto       | 1797694129: New client connected from 172.19.0.1:59388 as auto-FD06BCDE-AC86-1C79-92EB-A26DD3D58C7C (p4, c1, k60).
+Mosquitto       | 1797694129: Client auto-FD06BCDE-AC86-1C79-92EB-A26DD3D58C7C [172.19.0.1:59388] disconnected.
+Mosquitto       | 1797694130: Client auto-E5A7922D-C16D-CF42-7C20-259A7A005685 [172.19.0.1:59372] disconnected.
+Mosquitto       | 1797694130: New connection from 172.19.0.1:59390 on port 1883.
+Mosquitto       | 1797694130: New client connected from 172.19.0.1:59390 as auto-DFF220DF-445C-65BB-7DA0-A3303C9BC619 (p4, c1, k60).
+Mosquitto       | 1797694131: New connection from 172.19.0.1:59398 on port 1883.
+Mosquitto       | 1797694131: New client connected from 172.19.0.1:59398 as auto-660167C8-5DDB-BE7E-A490-3FCB994B1B69 (p4, c1, k60).
+Mosquitto       | 1797694131: Client auto-660167C8-5DDB-BE7E-A490-3FCB994B1B69 [172.19.0.1:59398] disconnected.
+Mosquitto       | 1797694131: Client auto-DFF220DF-445C-65BB-7DA0-A3303C9BC619 [172.19.0.1:59390] disconnected.
+Mosquitto       | 1797694136: New connection from 172.19.0.1:37659 on port 1883.
+Mosquitto       | 1797694136: Client 172.19.0.1 [172.19.0.1:37659] disconnected: connection closed by client.
+Mosquitto       | 1797694140: New connection from 172.19.0.1:46511 on port 1883.
+Mosquitto       | 1797694140: Client 172.19.0.1 [172.19.0.1:46511] disconnected: connection closed by client.
+Mosquitto       | 1797694167: New connection from 172.19.0.1:39744 on port 1883.
+Mosquitto       | 1797694167: New client connected from 172.19.0.1:39744 as auto-5D35AD07-F742-62B3-DC33-9EDAC0E34F36 (p4, c1, k60).
+Mosquitto       | 1797694167: Client auto-5D35AD07-F742-62B3-DC33-9EDAC0E34F36 [172.19.0.1:39744] disconnected.
+Mosquitto       | 1797694171: New connection from 172.19.0.1:46577 on port 1883.
+Mosquitto       | 1797694171: Client 172.19.0.1 [172.19.0.1:46577] disconnected: connection closed by client.
+Mosquitto       | 1797694197: New connection from 172.19.0.1:37283 on port 1883.
+Mosquitto       | 1797694197: Client 172.19.0.1 [172.19.0.1:37283] disconnected: connection closed by client.
+Mosquitto       | 1797694197: New connection from 172.19.0.1:43306 on port 1883.
+Mosquitto       | 1797694197: New client connected from 172.19.0.1:43306 as auto-BF797802-49FA-D514-E603-DA653F090CCC (p4, c1, k60).
+Mosquitto       | 1797694198: New connection from 172.19.0.1:43322 on port 1883.
+Mosquitto       | 1797694198: New client connected from 172.19.0.1:43322 as auto-7F00CCBD-43E1-A0A3-EFF9-D35618A47DB5 (p4, c1, k60).
+Mosquitto       | 1797694198: Client auto-7F00CCBD-43E1-A0A3-EFF9-D35618A47DB5 [172.19.0.1:43322] disconnected.
+Mosquitto       | 1797694198: Client auto-BF797802-49FA-D514-E603-DA653F090CCC [172.19.0.1:43306] disconnected.
+Mosquitto       | 1797694198: New connection from 172.19.0.1:43338 on port 1883.
+Mosquitto       | 1797694198: New client connected from 172.19.0.1:43338 as auto-C372CD04-CF9A-3AEB-4567-44A94F81FCB8 (p4, c1, k60).
+Mosquitto       | 1797694199: New connection from 172.19.0.1:43342 on port 1883.
+Mosquitto       | 1797694199: New client connected from 172.19.0.1:43342 as auto-AA791519-C6E4-97B9-2D59-3C1EC9EA7718 (p4, c1, k60).
+Mosquitto       | 1797694199: Client auto-AA791519-C6E4-97B9-2D59-3C1EC9EA7718 [172.19.0.1:43342] disconnected.
+Mosquitto       | 1797694200: Client auto-C372CD04-CF9A-3AEB-4567-44A94F81FCB8 [172.19.0.1:43338] disconnected.
+Mosquitto       | 1797694205: New connection from 172.19.0.1:38633 on port 1883.
+Mosquitto       | 1797694205: Client 172.19.0.1 [172.19.0.1:38633] disconnected: connection closed by client.
+Mosquitto       | 1797694206: New connection from 172.19.0.1:35039 on port 1883.
+Mosquitto       | 1797694206: Client 172.19.0.1 [172.19.0.1:35039] disconnected: connection closed by client.
+Mosquitto       | 1797694229: New connection from 172.19.0.1:51124 on port 1883.
+Mosquitto       | 1797694229: New client connected from 172.19.0.1:51124 as auto-65379FB2-8F43-C3BA-ACCC-7A3668B9A7CC (p4, c1, k60).
+Mosquitto       | 1797694229: New connection from 172.19.0.1:33807 on port 1883.
+Mosquitto       | 1797694229: Client 172.19.0.1 [172.19.0.1:33807] disconnected: connection closed by client.
+Mosquitto       | 1797694229: New connection from 172.19.0.1:39476 on port 1883.
+Mosquitto       | 1797694229: New client connected from 172.19.0.1:39476 as auto-789C422C-9216-0DA5-2455-2F677C4E93CB (p4, c1, k60).
+Mosquitto       | 1797694229: Client auto-65379FB2-8F43-C3BA-ACCC-7A3668B9A7CC [172.19.0.1:51124] disconnected.
+Mosquitto       | 1797694230: New connection from 172.19.0.1:39482 on port 1883.
+Mosquitto       | 1797694230: New client connected from 172.19.0.1:39482 as auto-2683116C-A367-6E0D-9442-5EEC4A9DF481 (p4, c1, k60).
+Mosquitto       | 1797694230: Client auto-2683116C-A367-6E0D-9442-5EEC4A9DF481 [172.19.0.1:39482] disconnected.
+Mosquitto       | 1797694230: Client auto-789C422C-9216-0DA5-2455-2F677C4E93CB [172.19.0.1:39476] disconnected.
+Mosquitto       | 1797694230: New connection from 172.19.0.1:39492 on port 1883.
+Mosquitto       | 1797694230: New client connected from 172.19.0.1:39492 as auto-35227318-09A4-7602-4810-8624E2BA9238 (p4, c1, k60).
+Mosquitto       | 1797694230: Client auto-35227318-09A4-7602-4810-8624E2BA9238 [172.19.0.1:39492] disconnected.
+Mosquitto       | 1797694241: New connection from 172.19.0.1:32911 on port 1883.
+Mosquitto       | 1797694241: Client 172.19.0.1 [172.19.0.1:32911] disconnected: connection closed by client.
+Mosquitto       | 1797694265: New connection from 172.19.0.1:36493 on port 1883.
+Mosquitto       | 1797694265: Client 172.19.0.1 [172.19.0.1:36493] disconnected: connection closed by client.
+Mosquitto       | 1797694265: New connection from 172.19.0.1:36318 on port 1883.
+Mosquitto       | 1797694265: New client connected from 172.19.0.1:36318 as auto-AC1E67F0-D1F7-2F61-624D-33E7F141E510 (p4, c1, k60).
+Mosquitto       | 1797694266: New connection from 172.19.0.1:36324 on port 1883.
+Mosquitto       | 1797694266: New client connected from 172.19.0.1:36324 as auto-386580A3-8E96-9A2B-7B10-85BB264956C2 (p4, c1, k60).
+Mosquitto       | 1797694266: Client auto-386580A3-8E96-9A2B-7B10-85BB264956C2 [172.19.0.1:36324] disconnected.
+Mosquitto       | 1797694267: Client auto-AC1E67F0-D1F7-2F61-624D-33E7F141E510 [172.19.0.1:36318] disconnected.
+Mosquitto       | 1797694267: New connection from 172.19.0.1:44684 on port 1883.
+Mosquitto       | 1797694267: New client connected from 172.19.0.1:44684 as auto-0F220861-F0DF-F2C6-F126-290655FDDF2E (p4, c1, k60).
+Mosquitto       | 1797694268: New connection from 172.19.0.1:44696 on port 1883.
+Mosquitto       | 1797694268: New client connected from 172.19.0.1:44696 as auto-1951EF4A-F840-102B-C026-32E864D10D09 (p4, c1, k60).
+Mosquitto       | 1797694268: Client auto-1951EF4A-F840-102B-C026-32E864D10D09 [172.19.0.1:44696] disconnected.
+Mosquitto       | 1797694268: Client auto-0F220861-F0DF-F2C6-F126-290655FDDF2E [172.19.0.1:44684] disconnected.
+Mosquitto       | 1797694270: New connection from 172.19.0.1:37571 on port 1883.
+Mosquitto       | 1797694270: Client 172.19.0.1 [172.19.0.1:37571] disconnected: connection closed by client.
+Mosquitto       | 1797694276: New connection from 172.19.0.1:41113 on port 1883.
+Mosquitto       | 1797694276: Client 172.19.0.1 [172.19.0.1:41113] disconnected: connection closed by client.
+Mosquitto       | 1797694291: New connection from 172.19.0.1:32818 on port 1883.
+Mosquitto       | 1797694291: New client connected from 172.19.0.1:32818 as auto-2FFE517F-EB8E-F209-E044-3E89C03602FB (p4, c1, k60).
+Mosquitto       | 1797694291: Client auto-2FFE517F-EB8E-F209-E044-3E89C03602FB [172.19.0.1:32818] disconnected.
+Mosquitto       | 1797694311: New connection from 172.19.0.1:43749 on port 1883.
+Mosquitto       | 1797694311: Client 172.19.0.1 [172.19.0.1:43749] disconnected: connection closed by client.
+Mosquitto       | 1797694333: New connection from 172.19.0.1:46085 on port 1883.
+Mosquitto       | 1797694333: Client 172.19.0.1 [172.19.0.1:46085] disconnected: connection closed by client.
+Mosquitto       | 1797694333: New connection from 172.19.0.1:42470 on port 1883.
+Mosquitto       | 1797694333: New client connected from 172.19.0.1:42470 as auto-F2352149-6AF6-8770-91AE-97C05A5BE7A7 (p4, c1, k60).
+Mosquitto       | 1797694334: New connection from 172.19.0.1:42484 on port 1883.
+Mosquitto       | 1797694334: New client connected from 172.19.0.1:42484 as auto-5833086A-C6B9-886F-EFB1-BBE5A4C85DA8 (p4, c1, k60).
+Mosquitto       | 1797694334: Client auto-5833086A-C6B9-886F-EFB1-BBE5A4C85DA8 [172.19.0.1:42484] disconnected.
+Mosquitto       | 1797694334: Client auto-F2352149-6AF6-8770-91AE-97C05A5BE7A7 [172.19.0.1:42470] disconnected.
+Mosquitto       | 1797694334: New connection from 172.19.0.1:42488 on port 1883.
+Mosquitto       | 1797694334: New client connected from 172.19.0.1:42488 as auto-23B37B7E-A88E-D266-392C-4678B1605928 (p4, c1, k60).
+Mosquitto       | 1797694335: New connection from 172.19.0.1:42504 on port 1883.
+Mosquitto       | 1797694335: New client connected from 172.19.0.1:42504 as auto-5067D7D0-0B35-3C20-E54B-E6EDD5705182 (p4, c1, k60).
+Mosquitto       | 1797694335: Client auto-5067D7D0-0B35-3C20-E54B-E6EDD5705182 [172.19.0.1:42504] disconnected.
+Mosquitto       | 1797694336: New connection from 172.19.0.1:33819 on port 1883.
+Mosquitto       | 1797694336: Client 172.19.0.1 [172.19.0.1:33819] disconnected: connection closed by client.
+Mosquitto       | 1797694336: Client auto-23B37B7E-A88E-D266-392C-4678B1605928 [172.19.0.1:42488] disconnected.
+Mosquitto       | 1797694346: New connection from 172.19.0.1:36855 on port 1883.
+Mosquitto       | 1797694346: Client 172.19.0.1 [172.19.0.1:36855] disconnected: connection closed by client.
+Mosquitto       | 1797694353: New connection from 172.19.0.1:59278 on port 1883.
+Mosquitto       | 1797694353: New client connected from 172.19.0.1:59278 as auto-AC433863-3930-2D34-8E3D-1FDB8A3D00F6 (p4, c1, k60).
+Mosquitto       | 1797694353: Client auto-AC433863-3930-2D34-8E3D-1FDB8A3D00F6 [172.19.0.1:59278] disconnected.
+Mosquitto       | 1797694381: New connection from 172.19.0.1:43417 on port 1883.
+Mosquitto       | 1797694381: Client 172.19.0.1 [172.19.0.1:43417] disconnected: connection closed by client.
+Mosquitto       | 1797694401: New connection from 172.19.0.1:35755 on port 1883.
+Mosquitto       | 1797694401: Client 172.19.0.1 [172.19.0.1:35755] disconnected: connection closed by client.
+Mosquitto       | 1797694401: New connection from 172.19.0.1:33555 on port 1883.
+Mosquitto       | 1797694401: Client 172.19.0.1 [172.19.0.1:33555] disconnected: connection closed by client.
+Mosquitto       | 1797694401: New connection from 172.19.0.1:51692 on port 1883.
+Mosquitto       | 1797694401: New client connected from 172.19.0.1:51692 as auto-383ACAFD-7EC3-7225-C9CA-D10C466B1270 (p4, c1, k60).
+Mosquitto       | 1797694402: New connection from 172.19.0.1:51694 on port 1883.
+Mosquitto       | 1797694402: New client connected from 172.19.0.1:51694 as auto-1FC8A70C-1632-DCE0-03ED-8081F2EA2444 (p4, c1, k60).
+Mosquitto       | 1797694402: Client auto-1FC8A70C-1632-DCE0-03ED-8081F2EA2444 [172.19.0.1:51694] disconnected.
+Mosquitto       | 1797694403: Client auto-383ACAFD-7EC3-7225-C9CA-D10C466B1270 [172.19.0.1:51692] disconnected.
+Mosquitto       | 1797694403: New connection from 172.19.0.1:51708 on port 1883.
+Mosquitto       | 1797694403: New client connected from 172.19.0.1:51708 as auto-0A4E6121-6D9D-6184-4C20-B6F6AB605307 (p4, c1, k60).
+Mosquitto       | 1797694404: New connection from 172.19.0.1:51716 on port 1883.
+Mosquitto       | 1797694404: New client connected from 172.19.0.1:51716 as auto-4ABDB9A4-E599-BED5-96FE-225E1C2C5FAB (p4, c1, k60).
+Mosquitto       | 1797694404: Client auto-4ABDB9A4-E599-BED5-96FE-225E1C2C5FAB [172.19.0.1:51716] disconnected.
+Mosquitto       | 1797694404: Client auto-0A4E6121-6D9D-6184-4C20-B6F6AB605307 [172.19.0.1:51708] disconnected.
+Mosquitto       | 1797694415: New connection from 172.19.0.1:43128 on port 1883.
+Mosquitto       | 1797694415: New client connected from 172.19.0.1:43128 as auto-15FFF963-A330-A262-74E2-FB002FC68083 (p4, c1, k60).
+Mosquitto       | 1797694415: Client auto-15FFF963-A330-A262-74E2-FB002FC68083 [172.19.0.1:43128] disconnected.
+Mosquitto       | 1797694416: New connection from 172.19.0.1:40851 on port 1883.
+Mosquitto       | 1797694416: Client 172.19.0.1 [172.19.0.1:40851] disconnected: connection closed by client.
+Mosquitto       | 1797694451: New connection from 172.19.0.1:42899 on port 1883.
+Mosquitto       | 1797694451: Client 172.19.0.1 [172.19.0.1:42899] disconnected: connection closed by client.
+Mosquitto       | 1797694466: New connection from 172.19.0.1:38693 on port 1883.
+Mosquitto       | 1797694466: Client 172.19.0.1 [172.19.0.1:38693] disconnected: connection closed by client.
+Mosquitto       | 1797694469: New connection from 172.19.0.1:46133 on port 1883.
+Mosquitto       | 1797694469: Client 172.19.0.1 [172.19.0.1:46133] disconnected: connection closed by client.
+Mosquitto       | 1797694469: New connection from 172.19.0.1:54580 on port 1883.
+Mosquitto       | 1797694469: New client connected from 172.19.0.1:54580 as auto-6D1D614A-0EAF-235F-7B86-E3342E9EC48E (p4, c1, k60).
+Mosquitto       | 1797694470: New connection from 172.19.0.1:54588 on port 1883.
+Mosquitto       | 1797694470: New client connected from 172.19.0.1:54588 as auto-50E991FF-F914-7D52-670C-9D1B4F9F81AA (p4, c1, k60).
+Mosquitto       | 1797694470: Client auto-50E991FF-F914-7D52-670C-9D1B4F9F81AA [172.19.0.1:54588] disconnected.
+Mosquitto       | 1797694471: Client auto-6D1D614A-0EAF-235F-7B86-E3342E9EC48E [172.19.0.1:54580] disconnected.
+Mosquitto       | 1797694471: New connection from 172.19.0.1:54596 on port 1883.
+Mosquitto       | 1797694471: New client connected from 172.19.0.1:54596 as auto-5A72E3D9-F79D-F673-1596-A763200D53F3 (p4, c1, k60).
+Mosquitto       | 1797694472: New connection from 172.19.0.1:54608 on port 1883.
+Mosquitto       | 1797694472: New client connected from 172.19.0.1:54608 as auto-4B687C6B-2C7F-7715-9C77-D6E45F4BB508 (p4, c1, k60).
+Mosquitto       | 1797694472: Client auto-4B687C6B-2C7F-7715-9C77-D6E45F4BB508 [172.19.0.1:54608] disconnected.
+Mosquitto       | 1797694472: Client auto-5A72E3D9-F79D-F673-1596-A763200D53F3 [172.19.0.1:54596] disconnected.
+Mosquitto       | 1797694477: New connection from 172.19.0.1:42678 on port 1883.
+Mosquitto       | 1797694477: New client connected from 172.19.0.1:42678 as auto-D60A4588-6387-67E1-8F79-819D0FB847B1 (p4, c1, k60).
+Mosquitto       | 1797694477: Client auto-D60A4588-6387-67E1-8F79-819D0FB847B1 [172.19.0.1:42678] disconnected.
+Mosquitto       | 1797694486: New connection from 172.19.0.1:45293 on port 1883.
+Mosquitto       | 1797694486: Client 172.19.0.1 [172.19.0.1:45293] disconnected: connection closed by client.
+Mosquitto       | 1797694521: New connection from 172.19.0.1:34251 on port 1883.
+Mosquitto       | 1797694521: Client 172.19.0.1 [172.19.0.1:34251] disconnected: connection closed by client.
+Mosquitto       | 1797694531: New connection from 172.19.0.1:33669 on port 1883.
+Mosquitto       | 1797694531: Client 172.19.0.1 [172.19.0.1:33669] disconnected: connection closed by client.
+Mosquitto       | 1797694537: New connection from 172.19.0.1:43793 on port 1883.
+Mosquitto       | 1797694537: Client 172.19.0.1 [172.19.0.1:43793] disconnected: connection closed by client.
+Mosquitto       | 1797694537: New connection from 172.19.0.1:58552 on port 1883.
+Mosquitto       | 1797694537: New client connected from 172.19.0.1:58552 as auto-1CE7B1A8-B874-426F-972B-CE8A39D3B699 (p4, c1, k60).
+Mosquitto       | 1797694538: New connection from 172.19.0.1:58560 on port 1883.
+Mosquitto       | 1797694538: New client connected from 172.19.0.1:58560 as auto-27C484ED-2714-FAA5-B70B-BF1320DF7F67 (p4, c1, k60).
+Mosquitto       | 1797694538: Client auto-27C484ED-2714-FAA5-B70B-BF1320DF7F67 [172.19.0.1:58560] disconnected.
+Mosquitto       | 1797694539: New connection from 172.19.0.1:43824 on port 1883.
+Mosquitto       | 1797694539: New client connected from 172.19.0.1:43824 as auto-E2379E62-07EE-41AF-9676-191D0E74F861 (p4, c1, k60).
+Mosquitto       | 1797694539: Client auto-1CE7B1A8-B874-426F-972B-CE8A39D3B699 [172.19.0.1:58552] disconnected.
+Mosquitto       | 1797694539: New connection from 172.19.0.1:58568 on port 1883.
+Mosquitto       | 1797694539: New client connected from 172.19.0.1:58568 as auto-C8AD8280-04B9-41DA-3DE5-95ECB1B81CA2 (p4, c1, k60).
+Mosquitto       | 1797694539: Client auto-E2379E62-07EE-41AF-9676-191D0E74F861 [172.19.0.1:43824] disconnected.
+Mosquitto       | 1797694540: New connection from 172.19.0.1:58574 on port 1883.
+Mosquitto       | 1797694540: New client connected from 172.19.0.1:58574 as auto-ABCC7B8D-716F-E299-DB65-CA4D65F7A493 (p4, c1, k60).
+Mosquitto       | 1797694540: Client auto-ABCC7B8D-716F-E299-DB65-CA4D65F7A493 [172.19.0.1:58574] disconnected.
+Mosquitto       | 1797694540: Client auto-C8AD8280-04B9-41DA-3DE5-95ECB1B81CA2 [172.19.0.1:58568] disconnected.
+Mosquitto       | 1797694555: New connection from 172.19.0.1:37937 on port 1883.
+Mosquitto       | 1797694555: Client 172.19.0.1 [172.19.0.1:37937] disconnected: connection closed by client.
+Mosquitto       | 1797694555: New connection from 172.19.0.1:35864 on port 1883.
+Mosquitto       | 1797694555: New client connected from 172.19.0.1:35864 as auto-365CD6DE-B507-C6FA-0810-C99A1FCF6229 (p4, c1, k60).
+Mosquitto       | 1797694555: Client auto-365CD6DE-B507-C6FA-0810-C99A1FCF6229 [172.19.0.1:35864] disconnected.
+Mosquitto       | 1797694556: New connection from 172.19.0.1:36337 on port 1883.
+Mosquitto       | 1797694556: Client 172.19.0.1 [172.19.0.1:36337] disconnected: connection closed by client.
+Mosquitto       | 1797694591: New connection from 172.19.0.1:45677 on port 1883.
+Mosquitto       | 1797694591: Client 172.19.0.1 [172.19.0.1:45677] disconnected: connection closed by client.
+Mosquitto       | 1797694596: New connection from 172.19.0.1:40197 on port 1883.
+Mosquitto       | 1797694596: Client 172.19.0.1 [172.19.0.1:40197] disconnected: connection closed by client.
+Mosquitto       | 1797694601: New connection from 172.19.0.1:52258 on port 1883.
+Mosquitto       | 1797694601: New client connected from 172.19.0.1:52258 as auto-B99F3B30-AEC6-FF0E-2AFC-3B45911EBD2B (p4, c1, k60).
+Mosquitto       | 1797694601: Client auto-B99F3B30-AEC6-FF0E-2AFC-3B45911EBD2B [172.19.0.1:52258] disconnected.
+Mosquitto       | 1797694605: New connection from 172.19.0.1:36945 on port 1883.
+Mosquitto       | 1797694605: Client 172.19.0.1 [172.19.0.1:36945] disconnected: connection closed by client.
+Mosquitto       | 1797694605: New connection from 172.19.0.1:45236 on port 1883.
+Mosquitto       | 1797694605: New client connected from 172.19.0.1:45236 as auto-A39F00B3-28FD-EC35-0833-0C6245177B19 (p4, c1, k60).
+Mosquitto       | 1797694606: New connection from 172.19.0.1:41426 on port 1883.
+Mosquitto       | 1797694606: New client connected from 172.19.0.1:41426 as auto-F4A135E3-0150-D1A4-800E-B8AE4EA00F15 (p4, c1, k60).
+Mosquitto       | 1797694606: Client auto-F4A135E3-0150-D1A4-800E-B8AE4EA00F15 [172.19.0.1:41426] disconnected.
+Mosquitto       | 1797694607: Client auto-A39F00B3-28FD-EC35-0833-0C6245177B19 [172.19.0.1:45236] disconnected.
+Mosquitto       | 1797694607: New connection from 172.19.0.1:41430 on port 1883.
+Mosquitto       | 1797694607: New client connected from 172.19.0.1:41430 as auto-77CA4D95-D004-9B10-5C17-DB284BC7066A (p4, c1, k60).
+Mosquitto       | 1797694608: New connection from 172.19.0.1:41440 on port 1883.
+Mosquitto       | 1797694608: New client connected from 172.19.0.1:41440 as auto-1D9B45C3-40DA-816B-1E5D-F826C103F471 (p4, c1, k60).
+Mosquitto       | 1797694608: Client auto-1D9B45C3-40DA-816B-1E5D-F826C103F471 [172.19.0.1:41440] disconnected.
+Mosquitto       | 1797694608: Client auto-77CA4D95-D004-9B10-5C17-DB284BC7066A [172.19.0.1:41430] disconnected.
+Mosquitto       | 1797694626: New connection from 172.19.0.1:35901 on port 1883.
+Mosquitto       | 1797694626: Client 172.19.0.1 [172.19.0.1:35901] disconnected: connection closed by client.
+Mosquitto       | 1797694661: New connection from 172.19.0.1:40249 on port 1883.
+Mosquitto       | 1797694661: Client 172.19.0.1 [172.19.0.1:40249] disconnected: connection closed by client.
+Mosquitto       | 1797694661: New connection from 172.19.0.1:38023 on port 1883.
+Mosquitto       | 1797694661: Client 172.19.0.1 [172.19.0.1:38023] disconnected: connection closed by client.
+Mosquitto       | 1797694663: New connection from 172.19.0.1:46274 on port 1883.
+Mosquitto       | 1797694663: New client connected from 172.19.0.1:46274 as auto-F80CB94A-4DF5-2069-EB1E-C7F0FCF02F4C (p4, c1, k60).
+Mosquitto       | 1797694663: Client auto-F80CB94A-4DF5-2069-EB1E-C7F0FCF02F4C [172.19.0.1:46274] disconnected.
+Mosquitto       | 1797694673: New connection from 172.19.0.1:35207 on port 1883.
+Mosquitto       | 1797694673: Client 172.19.0.1 [172.19.0.1:35207] disconnected: connection closed by client.
+Mosquitto       | 1797694673: New connection from 172.19.0.1:47596 on port 1883.
+Mosquitto       | 1797694673: New client connected from 172.19.0.1:47596 as auto-1261E7AD-A104-54EE-799D-E666AAD9CB33 (p4, c1, k60).
+Mosquitto       | 1797694674: New connection from 172.19.0.1:47600 on port 1883.
+Mosquitto       | 1797694674: New client connected from 172.19.0.1:47600 as auto-FF216688-AAE4-1871-8FDB-B2DEED44B3E6 (p4, c1, k60).
+Mosquitto       | 1797694674: Client auto-FF216688-AAE4-1871-8FDB-B2DEED44B3E6 [172.19.0.1:47600] disconnected.
+Mosquitto       | 1797694675: Client auto-1261E7AD-A104-54EE-799D-E666AAD9CB33 [172.19.0.1:47596] disconnected.
+Mosquitto       | 1797694675: New connection from 172.19.0.1:47610 on port 1883.
+Mosquitto       | 1797694675: New client connected from 172.19.0.1:47610 as auto-E8C575EB-F795-51E1-A5DB-EE376573B9F3 (p4, c1, k60).
+Mosquitto       | 1797694676: New connection from 172.19.0.1:56364 on port 1883.
+Mosquitto       | 1797694676: New client connected from 172.19.0.1:56364 as auto-27DBBF16-3B57-C856-6591-71B817852AFD (p4, c1, k60).
+Mosquitto       | 1797694676: Client auto-27DBBF16-3B57-C856-6591-71B817852AFD [172.19.0.1:56364] disconnected.
+Mosquitto       | 1797694676: Client auto-E8C575EB-F795-51E1-A5DB-EE376573B9F3 [172.19.0.1:47610] disconnected.
+Mosquitto       | 1797694696: New connection from 172.19.0.1:38981 on port 1883.
+Mosquitto       | 1797694696: Client 172.19.0.1 [172.19.0.1:38981] disconnected: connection closed by client.
+Mosquitto       | 1797694725: New connection from 172.19.0.1:42176 on port 1883.
+Mosquitto       | 1797694725: New client connected from 172.19.0.1:42176 as auto-049A73EA-098A-831A-52F8-245F648D0D66 (p4, c1, k60).
+Mosquitto       | 1797694725: Client auto-049A73EA-098A-831A-52F8-245F648D0D66 [172.19.0.1:42176] disconnected.
+Mosquitto       | 1797694726: New connection from 172.19.0.1:44279 on port 1883.
+Mosquitto       | 1797694726: Client 172.19.0.1 [172.19.0.1:44279] disconnected: connection closed by client.
+Mosquitto       | 1797694731: New connection from 172.19.0.1:36947 on port 1883.
+Mosquitto       | 1797694731: Client 172.19.0.1 [172.19.0.1:36947] disconnected: connection closed by client.
+Mosquitto       | 1797694741: New connection from 172.19.0.1:34421 on port 1883.
+Mosquitto       | 1797694741: Client 172.19.0.1 [172.19.0.1:34421] disconnected: connection closed by client.
+Mosquitto       | 1797694741: New connection from 172.19.0.1:50178 on port 1883.
+Mosquitto       | 1797694741: New client connected from 172.19.0.1:50178 as auto-63BCF614-5111-54C9-0639-AC04AE3B8345 (p4, c1, k60).
+Mosquitto       | 1797694742: New connection from 172.19.0.1:50190 on port 1883.
+Mosquitto       | 1797694742: New client connected from 172.19.0.1:50190 as auto-7A716061-52FA-C4EC-9414-4823FBCF2A50 (p4, c1, k60).
+Mosquitto       | 1797694742: Client auto-7A716061-52FA-C4EC-9414-4823FBCF2A50 [172.19.0.1:50190] disconnected.
+Mosquitto       | 1797694743: Client auto-63BCF614-5111-54C9-0639-AC04AE3B8345 [172.19.0.1:50178] disconnected.
+Mosquitto       | 1797694743: New connection from 172.19.0.1:50202 on port 1883.
+Mosquitto       | 1797694743: New client connected from 172.19.0.1:50202 as auto-B7D44AE4-0288-3ECD-A429-582E1FF6B9D0 (p4, c1, k60).
+Mosquitto       | 1797694744: New connection from 172.19.0.1:50204 on port 1883.
+Mosquitto       | 1797694744: New client connected from 172.19.0.1:50204 as auto-D7600725-244F-DAF2-32FB-FFDDEB332C29 (p4, c1, k60).
+Mosquitto       | 1797694744: Client auto-D7600725-244F-DAF2-32FB-FFDDEB332C29 [172.19.0.1:50204] disconnected.
+Mosquitto       | 1797694744: Client auto-B7D44AE4-0288-3ECD-A429-582E1FF6B9D0 [172.19.0.1:50202] disconnected.
+Mosquitto       | 1797694766: New connection from 172.19.0.1:38531 on port 1883.
+Mosquitto       | 1797694766: Client 172.19.0.1 [172.19.0.1:38531] disconnected: connection closed by client.
+Mosquitto       | 1797694787: New connection from 172.19.0.1:60406 on port 1883.
+Mosquitto       | 1797694787: New client connected from 172.19.0.1:60406 as auto-F918884F-9223-6AEE-DCC3-0DAA1341B9C5 (p4, c1, k60).
+Mosquitto       | 1797694787: Client auto-F918884F-9223-6AEE-DCC3-0DAA1341B9C5 [172.19.0.1:60406] disconnected.
+Mosquitto       | 1797694791: New connection from 172.19.0.1:34451 on port 1883.
+Mosquitto       | 1797694791: Client 172.19.0.1 [172.19.0.1:34451] disconnected: connection closed by client.
+Mosquitto       | 1797694801: New connection from 172.19.0.1:40491 on port 1883.
+Mosquitto       | 1797694801: Client 172.19.0.1 [172.19.0.1:40491] disconnected: connection closed by client.
+Mosquitto       | 1797694809: New connection from 172.19.0.1:34465 on port 1883.
+Mosquitto       | 1797694809: Client 172.19.0.1 [172.19.0.1:34465] disconnected: connection closed by client.
+Mosquitto       | 1797694809: New connection from 172.19.0.1:55226 on port 1883.
+Mosquitto       | 1797694809: New client connected from 172.19.0.1:55226 as auto-CB842779-82AB-F071-961F-9FA98580ECE9 (p4, c1, k60).
+Mosquitto       | 1797694810: New connection from 172.19.0.1:55234 on port 1883.
+Mosquitto       | 1797694810: New client connected from 172.19.0.1:55234 as auto-2F5AA11C-AF5B-4C93-156D-9E720A0D4B1F (p4, c1, k60).
+Mosquitto       | 1797694810: Client auto-2F5AA11C-AF5B-4C93-156D-9E720A0D4B1F [172.19.0.1:55234] disconnected.
+Mosquitto       | 1797694811: Client auto-CB842779-82AB-F071-961F-9FA98580ECE9 [172.19.0.1:55226] disconnected.
+Mosquitto       | 1797694812: New connection from 172.19.0.1:55240 on port 1883.
+Mosquitto       | 1797694812: New client connected from 172.19.0.1:55240 as auto-A077701D-966C-559E-FB7D-A83A24055913 (p4, c1, k60).
+Mosquitto       | 1797694813: New connection from 172.19.0.1:55244 on port 1883.
+Mosquitto       | 1797694813: New client connected from 172.19.0.1:55244 as auto-F1436C16-D391-3B13-5585-5388712D31AF (p4, c1, k60).
+Mosquitto       | 1797694813: Client auto-F1436C16-D391-3B13-5585-5388712D31AF [172.19.0.1:55244] disconnected.
+Mosquitto       | 1797694813: Client auto-A077701D-966C-559E-FB7D-A83A24055913 [172.19.0.1:55240] disconnected.
+Mosquitto       | 1797694836: New connection from 172.19.0.1:36485 on port 1883.
+Mosquitto       | 1797694836: Client 172.19.0.1 [172.19.0.1:36485] disconnected: connection closed by client.
+Mosquitto       | 1797694841: New connection from 172.19.0.1:40267 on port 1883.
+Mosquitto       | 1797694841: Client 172.19.0.1 [172.19.0.1:40267] disconnected: connection closed by client.
+Mosquitto       | 1797694841: New connection from 172.19.0.1:46798 on port 1883.
+Mosquitto       | 1797694841: New client connected from 172.19.0.1:46798 as auto-E7495F97-584F-65BB-62F8-99E694BB3EC5 (p4, c1, k60).
+Mosquitto       | 1797694842: New connection from 172.19.0.1:46810 on port 1883.
+Mosquitto       | 1797694842: New client connected from 172.19.0.1:46810 as auto-A031099D-FFEF-E280-16D0-253042C57711 (p4, c1, k60).
+Mosquitto       | 1797694842: Client auto-A031099D-FFEF-E280-16D0-253042C57711 [172.19.0.1:46810] disconnected.
+Mosquitto       | 1797694842: Client auto-E7495F97-584F-65BB-62F8-99E694BB3EC5 [172.19.0.1:46798] disconnected.
+Mosquitto       | 1797694842: New connection from 172.19.0.1:46824 on port 1883.
+Mosquitto       | 1797694842: New client connected from 172.19.0.1:46824 as auto-F0BDEFA6-FB73-E8A7-7002-728DEF5BC563 (p4, c1, k60).
+Mosquitto       | 1797694842: Client auto-F0BDEFA6-FB73-E8A7-7002-728DEF5BC563 [172.19.0.1:46824] disconnected.
+Mosquitto       | 1797694849: New connection from 172.19.0.1:38396 on port 1883.
+Mosquitto       | 1797694849: New client connected from 172.19.0.1:38396 as auto-F60FB3D5-ECA1-DC56-79D4-F5C0052149B6 (p4, c1, k60).
+Mosquitto       | 1797694849: Client auto-F60FB3D5-ECA1-DC56-79D4-F5C0052149B6 [172.19.0.1:38396] disconnected.
+Mosquitto       | 1797694856: New connection from 172.19.0.1:34849 on port 1883.
+Mosquitto       | 1797694856: Client 172.19.0.1 [172.19.0.1:34849] disconnected: connection closed by client.
+Mosquitto       | 1797694871: New connection from 172.19.0.1:39139 on port 1883.
+Mosquitto       | 1797694871: Client 172.19.0.1 [172.19.0.1:39139] disconnected: connection closed by client.
+Mosquitto       | 1797694878: New connection from 172.19.0.1:40607 on port 1883.
+Mosquitto       | 1797694878: Client 172.19.0.1 [172.19.0.1:40607] disconnected: connection closed by client.
+Mosquitto       | 1797694878: New connection from 172.19.0.1:51468 on port 1883.
+Mosquitto       | 1797694878: New client connected from 172.19.0.1:51468 as auto-CD87F9E8-DE6D-7A2E-2052-4D6210D3D352 (p4, c1, k60).
+Mosquitto       | 1797694879: New connection from 172.19.0.1:51480 on port 1883.
+Mosquitto       | 1797694879: New client connected from 172.19.0.1:51480 as auto-FA76616A-8DD8-65CB-80C8-24D3B866B4CC (p4, c1, k60).
+Mosquitto       | 1797694879: Client auto-FA76616A-8DD8-65CB-80C8-24D3B866B4CC [172.19.0.1:51480] disconnected.
+Mosquitto       | 1797694879: Client auto-CD87F9E8-DE6D-7A2E-2052-4D6210D3D352 [172.19.0.1:51468] disconnected.
+Mosquitto       | 1797694879: New connection from 172.19.0.1:51496 on port 1883.
+Mosquitto       | 1797694879: New client connected from 172.19.0.1:51496 as auto-A211BADF-EE2F-805A-DCE3-AFBBE3C32319 (p4, c1, k60).
+Mosquitto       | 1797694880: New connection from 172.19.0.1:51508 on port 1883.
+Mosquitto       | 1797694880: New client connected from 172.19.0.1:51508 as auto-B96BE965-CB25-B3F4-C68F-CC6A6238B76D (p4, c1, k60).
+Mosquitto       | 1797694880: Client auto-B96BE965-CB25-B3F4-C68F-CC6A6238B76D [172.19.0.1:51508] disconnected.
+Mosquitto       | 1797694881: Client auto-A211BADF-EE2F-805A-DCE3-AFBBE3C32319 [172.19.0.1:51496] disconnected.
+Mosquitto       | 1797694906: New connection from 172.19.0.1:44689 on port 1883.
+Mosquitto       | 1797694906: Client 172.19.0.1 [172.19.0.1:44689] disconnected: connection closed by client.
+Mosquitto       | 1797694911: New connection from 172.19.0.1:41244 on port 1883.
+Mosquitto       | 1797694911: New client connected from 172.19.0.1:41244 as auto-EEAE42CC-7105-1C60-73C0-12FCDAF4FDB3 (p4, c1, k60).
+Mosquitto       | 1797694911: Client auto-EEAE42CC-7105-1C60-73C0-12FCDAF4FDB3 [172.19.0.1:41244] disconnected.
+Mosquitto       | 1797694921: New connection from 172.19.0.1:38895 on port 1883.
+Mosquitto       | 1797694921: Client 172.19.0.1 [172.19.0.1:38895] disconnected: connection closed by client.
+Mosquitto       | 1797694941: New connection from 172.19.0.1:41237 on port 1883.
+Mosquitto       | 1797694941: Client 172.19.0.1 [172.19.0.1:41237] disconnected: connection closed by client.
+Mosquitto       | 1797694946: New connection from 172.19.0.1:34459 on port 1883.
+Mosquitto       | 1797694946: Client 172.19.0.1 [172.19.0.1:34459] disconnected: connection closed by client.
+Mosquitto       | 1797694946: New connection from 172.19.0.1:60782 on port 1883.
+Mosquitto       | 1797694946: New client connected from 172.19.0.1:60782 as auto-53D40323-89AE-515E-CBB0-FD3AD62F4EA0 (p4, c1, k60).
+Mosquitto       | 1797694947: New connection from 172.19.0.1:51286 on port 1883.
+Mosquitto       | 1797694947: New client connected from 172.19.0.1:51286 as auto-C78BAF29-D69D-1737-10C4-2A45EF6D52C8 (p4, c1, k60).
+Mosquitto       | 1797694947: Client auto-C78BAF29-D69D-1737-10C4-2A45EF6D52C8 [172.19.0.1:51286] disconnected.
+Mosquitto       | 1797694947: Client auto-53D40323-89AE-515E-CBB0-FD3AD62F4EA0 [172.19.0.1:60782] disconnected.
+Mosquitto       | 1797694947: New connection from 172.19.0.1:51292 on port 1883.
+Mosquitto       | 1797694947: New client connected from 172.19.0.1:51292 as auto-0CA769B4-315F-0996-2EBC-76891345063A (p4, c1, k60).
+Mosquitto       | 1797694948: New connection from 172.19.0.1:51300 on port 1883.
+Mosquitto       | 1797694948: New client connected from 172.19.0.1:51300 as auto-3F4B8F3E-EEB8-3F75-86FD-A9179A0D363C (p4, c1, k60).
+Mosquitto       | 1797694948: Client auto-3F4B8F3E-EEB8-3F75-86FD-A9179A0D363C [172.19.0.1:51300] disconnected.
+Mosquitto       | 1797694949: Client auto-0CA769B4-315F-0996-2EBC-76891345063A [172.19.0.1:51292] disconnected.
+Mosquitto       | 1797694973: New connection from 172.19.0.1:46684 on port 1883.
+Mosquitto       | 1797694973: New client connected from 172.19.0.1:46684 as auto-576EF243-81F2-A74E-90BD-B321E449545A (p4, c1, k60).
+Mosquitto       | 1797694973: Client auto-576EF243-81F2-A74E-90BD-B321E449545A [172.19.0.1:46684] disconnected.
+Mosquitto       | 1797694976: New connection from 172.19.0.1:43995 on port 1883.
+Mosquitto       | 1797694976: Client 172.19.0.1 [172.19.0.1:43995] disconnected: connection closed by client.
+Mosquitto       | 1797694986: New connection from 172.19.0.1:41321 on port 1883.
+Mosquitto       | 1797694986: Client 172.19.0.1 [172.19.0.1:41321] disconnected: connection closed by client.
+Mosquitto       | 1797695011: New connection from 172.19.0.1:32775 on port 1883.
+Mosquitto       | 1797695011: Client 172.19.0.1 [172.19.0.1:32775] disconnected: connection closed by client.
+Mosquitto       | 1797695014: New connection from 172.19.0.1:33127 on port 1883.
+Mosquitto       | 1797695014: Client 172.19.0.1 [172.19.0.1:33127] disconnected: connection closed by client.
+Mosquitto       | 1797695014: New connection from 172.19.0.1:40434 on port 1883.
+Mosquitto       | 1797695014: New client connected from 172.19.0.1:40434 as auto-3290311F-60AE-F05D-B1E2-9843C74670EA (p4, c1, k60).
+Mosquitto       | 1797695015: New connection from 172.19.0.1:40436 on port 1883.
+Mosquitto       | 1797695015: New client connected from 172.19.0.1:40436 as auto-833FB4DB-AFC3-217A-E2CA-7A214E80E29E (p4, c1, k60).
+Mosquitto       | 1797695015: Client auto-833FB4DB-AFC3-217A-E2CA-7A214E80E29E [172.19.0.1:40436] disconnected.
+Mosquitto       | 1797695015: Client auto-3290311F-60AE-F05D-B1E2-9843C74670EA [172.19.0.1:40434] disconnected.
+Mosquitto       | 1797695015: New connection from 172.19.0.1:40438 on port 1883.
+Mosquitto       | 1797695015: New client connected from 172.19.0.1:40438 as auto-E25226B8-3D8B-A0B9-9F81-486AA94A485B (p4, c1, k60).
+Mosquitto       | 1797695016: New connection from 172.19.0.1:49422 on port 1883.
+Mosquitto       | 1797695016: New client connected from 172.19.0.1:49422 as auto-807FD49C-EDCA-849C-F219-DA13ECA9A931 (p4, c1, k60).
+Mosquitto       | 1797695016: Client auto-807FD49C-EDCA-849C-F219-DA13ECA9A931 [172.19.0.1:49422] disconnected.
+Mosquitto       | 1797695017: Client auto-E25226B8-3D8B-A0B9-9F81-486AA94A485B [172.19.0.1:40438] disconnected.
+Mosquitto       | 1797695035: New connection from 172.19.0.1:41264 on port 1883.
+Mosquitto       | 1797695035: New client connected from 172.19.0.1:41264 as auto-5F4C77B0-257E-F555-8E6F-1A0A50A11F74 (p4, c1, k60).
+Mosquitto       | 1797695035: Client auto-5F4C77B0-257E-F555-8E6F-1A0A50A11F74 [172.19.0.1:41264] disconnected.
+Mosquitto       | 1797695046: New connection from 172.19.0.1:35403 on port 1883.
+Mosquitto       | 1797695046: Client 172.19.0.1 [172.19.0.1:35403] disconnected: connection closed by client.
+Mosquitto       | 1797695051: New connection from 172.19.0.1:39753 on port 1883.
+Mosquitto       | 1797695051: Client 172.19.0.1 [172.19.0.1:39753] disconnected: connection closed by client.
+Mosquitto       | 1797695081: New connection from 172.19.0.1:43125 on port 1883.
+Mosquitto       | 1797695081: Client 172.19.0.1 [172.19.0.1:43125] disconnected: connection closed by client.
+Mosquitto       | 1797695082: New connection from 172.19.0.1:42617 on port 1883.
+Mosquitto       | 1797695082: Client 172.19.0.1 [172.19.0.1:42617] disconnected: connection closed by client.
+Mosquitto       | 1797695082: New connection from 172.19.0.1:32904 on port 1883.
+Mosquitto       | 1797695082: New client connected from 172.19.0.1:32904 as auto-28868C14-564F-37E1-FCD2-EFD2E3353458 (p4, c1, k60).
+Mosquitto       | 1797695083: New connection from 172.19.0.1:32920 on port 1883.
+Mosquitto       | 1797695083: New client connected from 172.19.0.1:32920 as auto-278497E8-34D4-3AC5-084E-E341CD0001AE (p4, c1, k60).
+Mosquitto       | 1797695083: Client auto-278497E8-34D4-3AC5-084E-E341CD0001AE [172.19.0.1:32920] disconnected.
+Mosquitto       | 1797695083: Client auto-28868C14-564F-37E1-FCD2-EFD2E3353458 [172.19.0.1:32904] disconnected.
+Mosquitto       | 1797695083: New connection from 172.19.0.1:32932 on port 1883.
+Mosquitto       | 1797695083: New client connected from 172.19.0.1:32932 as auto-069DC0D1-EDC4-EC0B-BCF7-7B911EDD8B62 (p4, c1, k60).
+Mosquitto       | 1797695084: New connection from 172.19.0.1:32942 on port 1883.
+Mosquitto       | 1797695084: New client connected from 172.19.0.1:32942 as auto-692E5097-BCDF-1520-5010-8A999C9FC306 (p4, c1, k60).
+Mosquitto       | 1797695084: Client auto-692E5097-BCDF-1520-5010-8A999C9FC306 [172.19.0.1:32942] disconnected.
+Mosquitto       | 1797695085: Client auto-069DC0D1-EDC4-EC0B-BCF7-7B911EDD8B62 [172.19.0.1:32932] disconnected.
+Mosquitto       | 1797695097: New connection from 172.19.0.1:58520 on port 1883.
+Mosquitto       | 1797695097: New client connected from 172.19.0.1:58520 as auto-A66988FB-36BC-1338-2C9F-3424EEDDD9CD (p4, c1, k60).
+Mosquitto       | 1797695097: Client auto-A66988FB-36BC-1338-2C9F-3424EEDDD9CD [172.19.0.1:58520] disconnected.
+Mosquitto       | 1797695116: New connection from 172.19.0.1:42353 on port 1883.
+Mosquitto       | 1797695116: Client 172.19.0.1 [172.19.0.1:42353] disconnected: connection closed by client.
+Mosquitto       | 1797695116: New connection from 172.19.0.1:38185 on port 1883.
+Mosquitto       | 1797695116: Client 172.19.0.1 [172.19.0.1:38185] disconnected: connection closed by client.
+Mosquitto       | 1797695150: New connection from 172.19.0.1:35475 on port 1883.
+Mosquitto       | 1797695150: Client 172.19.0.1 [172.19.0.1:35475] disconnected: connection closed by client.
+Mosquitto       | 1797695150: New connection from 172.19.0.1:58132 on port 1883.
+Mosquitto       | 1797695150: New client connected from 172.19.0.1:58132 as auto-A5ED4337-7F07-7F91-8A85-9260564C8821 (p4, c1, k60).
+Mosquitto       | 1797695151: New connection from 172.19.0.1:58134 on port 1883.
+Mosquitto       | 1797695151: New client connected from 172.19.0.1:58134 as auto-43874D33-5E84-7615-2E71-E6AB7771C495 (p4, c1, k60).
+Mosquitto       | 1797695151: Client auto-43874D33-5E84-7615-2E71-E6AB7771C495 [172.19.0.1:58134] disconnected.
+Mosquitto       | 1797695151: Client auto-A5ED4337-7F07-7F91-8A85-9260564C8821 [172.19.0.1:58132] disconnected.
+Mosquitto       | 1797695151: New connection from 172.19.0.1:58146 on port 1883.
+Mosquitto       | 1797695151: New client connected from 172.19.0.1:58146 as auto-24EDF981-2AD7-BF0B-7FC2-2C35B2E3BF4E (p4, c1, k60).
+Mosquitto       | 1797695151: New connection from 172.19.0.1:45435 on port 1883.
+Mosquitto       | 1797695151: Client 172.19.0.1 [172.19.0.1:45435] disconnected: connection closed by client.
+Mosquitto       | 1797695152: New connection from 172.19.0.1:58160 on port 1883.
+Mosquitto       | 1797695152: New client connected from 172.19.0.1:58160 as auto-2C1AFE73-8D5E-D122-0232-D276BD55B6C2 (p4, c1, k60).
+Mosquitto       | 1797695152: Client auto-2C1AFE73-8D5E-D122-0232-D276BD55B6C2 [172.19.0.1:58160] disconnected.
+Mosquitto       | 1797695153: Client auto-24EDF981-2AD7-BF0B-7FC2-2C35B2E3BF4E [172.19.0.1:58146] disconnected.
+Mosquitto       | 1797695159: New connection from 172.19.0.1:38094 on port 1883.
+Mosquitto       | 1797695159: New client connected from 172.19.0.1:38094 as auto-3347B922-A1C6-2F78-CF76-4AE835E344ED (p4, c1, k60).
+Mosquitto       | 1797695159: Client auto-3347B922-A1C6-2F78-CF76-4AE835E344ED [172.19.0.1:38094] disconnected.
+Mosquitto       | 1797695167: New connection from 172.19.0.1:39239 on port 1883.
+Mosquitto       | 1797695167: Client 172.19.0.1 [172.19.0.1:39239] disconnected: connection closed by client.
+Mosquitto       | 1797695167: New connection from 172.19.0.1:57810 on port 1883.
+Mosquitto       | 1797695167: New client connected from 172.19.0.1:57810 as auto-C52F971C-0F9E-4F61-4A9A-3D2A1D4AA75E (p4, c1, k60).
+Mosquitto       | 1797695167: Client auto-C52F971C-0F9E-4F61-4A9A-3D2A1D4AA75E [172.19.0.1:57810] disconnected.
+Mosquitto       | 1797695181: New connection from 172.19.0.1:43129 on port 1883.
+Mosquitto       | 1797695181: Client 172.19.0.1 [172.19.0.1:43129] disconnected: connection closed by client.
+Mosquitto       | 1797695186: New connection from 172.19.0.1:38707 on port 1883.
+Mosquitto       | 1797695186: Client 172.19.0.1 [172.19.0.1:38707] disconnected: connection closed by client.
+Mosquitto       | 1797695218: New connection from 172.19.0.1:39071 on port 1883.
+Mosquitto       | 1797695218: Client 172.19.0.1 [172.19.0.1:39071] disconnected: connection closed by client.
+Mosquitto       | 1797695218: New connection from 172.19.0.1:53758 on port 1883.
+Mosquitto       | 1797695218: New client connected from 172.19.0.1:53758 as auto-2051C53B-E3B0-AF36-DF9A-3319B3A35344 (p4, c1, k60).
+Mosquitto       | 1797695219: New connection from 172.19.0.1:53774 on port 1883.
+Mosquitto       | 1797695219: New client connected from 172.19.0.1:53774 as auto-3FA4025B-3F17-9873-5712-A0528BE7D4E8 (p4, c1, k60).
+Mosquitto       | 1797695219: Client auto-3FA4025B-3F17-9873-5712-A0528BE7D4E8 [172.19.0.1:53774] disconnected.
+Mosquitto       | 1797695219: Client auto-2051C53B-E3B0-AF36-DF9A-3319B3A35344 [172.19.0.1:53758] disconnected.
+Mosquitto       | 1797695219: New connection from 172.19.0.1:53776 on port 1883.
+Mosquitto       | 1797695219: New client connected from 172.19.0.1:53776 as auto-6ADD32A8-19DD-F67B-A730-6B4AF3EFC144 (p4, c1, k60).
+Mosquitto       | 1797695220: New connection from 172.19.0.1:53780 on port 1883.
+Mosquitto       | 1797695220: New client connected from 172.19.0.1:53780 as auto-5C1E224E-4F3B-D509-22A2-2F449080F347 (p4, c1, k60).
+Mosquitto       | 1797695220: Client auto-5C1E224E-4F3B-D509-22A2-2F449080F347 [172.19.0.1:53780] disconnected.
+Mosquitto       | 1797695221: New connection from 172.19.0.1:49944 on port 1883.
+Mosquitto       | 1797695221: New client connected from 172.19.0.1:49944 as auto-05B3C394-1555-A0CA-283C-655F325E445B (p4, c1, k60).
+Mosquitto       | 1797695221: Client auto-6ADD32A8-19DD-F67B-A730-6B4AF3EFC144 [172.19.0.1:53776] disconnected.
+Mosquitto       | 1797695221: New connection from 172.19.0.1:46659 on port 1883.
+Mosquitto       | 1797695221: Client 172.19.0.1 [172.19.0.1:46659] disconnected: connection closed by client.
+Mosquitto       | 1797695221: Client auto-05B3C394-1555-A0CA-283C-655F325E445B [172.19.0.1:49944] disconnected.
+Mosquitto       | 1797695246: New connection from 172.19.0.1:43663 on port 1883.
+Mosquitto       | 1797695246: Client 172.19.0.1 [172.19.0.1:43663] disconnected: connection closed by client.
+Mosquitto       | 1797695256: New connection from 172.19.0.1:44921 on port 1883.
+Mosquitto       | 1797695256: Client 172.19.0.1 [172.19.0.1:44921] disconnected: connection closed by client.
+Mosquitto       | 1797695283: New connection from 172.19.0.1:54976 on port 1883.
+Mosquitto       | 1797695283: New client connected from 172.19.0.1:54976 as auto-437FA07B-525D-6E58-B370-31D643EAE9C9 (p4, c1, k60).
+Mosquitto       | 1797695283: Client auto-437FA07B-525D-6E58-B370-31D643EAE9C9 [172.19.0.1:54976] disconnected.
+Mosquitto       | 1797695286: New connection from 172.19.0.1:33071 on port 1883.
+Mosquitto       | 1797695286: Client 172.19.0.1 [172.19.0.1:33071] disconnected: connection closed by client.
+Mosquitto       | 1797695286: New connection from 172.19.0.1:50204 on port 1883.
+Mosquitto       | 1797695286: New client connected from 172.19.0.1:50204 as auto-0354979C-B4C7-1A0E-4E18-9F7F6436BD5D (p4, c1, k60).
+Mosquitto       | 1797695287: New connection from 172.19.0.1:50212 on port 1883.
+Mosquitto       | 1797695287: New client connected from 172.19.0.1:50212 as auto-D03BCEE7-8BF2-5F54-99C2-9877A15A0BEE (p4, c1, k60).
+Mosquitto       | 1797695287: Client auto-D03BCEE7-8BF2-5F54-99C2-9877A15A0BEE [172.19.0.1:50212] disconnected.
+Mosquitto       | 1797695287: Client auto-0354979C-B4C7-1A0E-4E18-9F7F6436BD5D [172.19.0.1:50204] disconnected.
+Mosquitto       | 1797695287: New connection from 172.19.0.1:50216 on port 1883.
+Mosquitto       | 1797695287: New client connected from 172.19.0.1:50216 as auto-03BEB1A3-15B5-3B0E-AE9D-074316C0D681 (p4, c1, k60).
+Mosquitto       | 1797695288: New connection from 172.19.0.1:50228 on port 1883.
+Mosquitto       | 1797695288: New client connected from 172.19.0.1:50228 as auto-BE9D0B73-349C-0DAD-DA1D-C7BA0C562617 (p4, c1, k60).
+Mosquitto       | 1797695288: Client auto-BE9D0B73-349C-0DAD-DA1D-C7BA0C562617 [172.19.0.1:50228] disconnected.
+Mosquitto       | 1797695289: Client auto-03BEB1A3-15B5-3B0E-AE9D-074316C0D681 [172.19.0.1:50216] disconnected.
+Mosquitto       | 1797695291: New connection from 172.19.0.1:34817 on port 1883.
+Mosquitto       | 1797695291: Client 172.19.0.1 [172.19.0.1:34817] disconnected: connection closed by client.
+Mosquitto       | 1797695311: New connection from 172.19.0.1:43171 on port 1883.
+Mosquitto       | 1797695311: Client 172.19.0.1 [172.19.0.1:43171] disconnected: connection closed by client.
+Mosquitto       | 1797695326: New connection from 172.19.0.1:33333 on port 1883.
+Mosquitto       | 1797695326: Client 172.19.0.1 [172.19.0.1:33333] disconnected: connection closed by client.
+Mosquitto       | 1797695345: New connection from 172.19.0.1:53392 on port 1883.
+Mosquitto       | 1797695345: New client connected from 172.19.0.1:53392 as auto-A19DCFD4-F552-682B-EE28-7FA93F944F4B (p4, c1, k60).
+Mosquitto       | 1797695345: Client auto-A19DCFD4-F552-682B-EE28-7FA93F944F4B [172.19.0.1:53392] disconnected.
+Mosquitto       | 1797695354: New connection from 172.19.0.1:43207 on port 1883.
+Mosquitto       | 1797695354: Client 172.19.0.1 [172.19.0.1:43207] disconnected: connection closed by client.
+Mosquitto       | 1797695354: New connection from 172.19.0.1:43264 on port 1883.
+Mosquitto       | 1797695354: New client connected from 172.19.0.1:43264 as auto-D122C8BD-16F3-59E1-CF5C-72618E953A3D (p4, c1, k60).
+Mosquitto       | 1797695355: New connection from 172.19.0.1:43266 on port 1883.
+Mosquitto       | 1797695355: New client connected from 172.19.0.1:43266 as auto-72F17FD6-A9BB-E3CE-152C-2E2928C9542B (p4, c1, k60).
+Mosquitto       | 1797695355: Client auto-72F17FD6-A9BB-E3CE-152C-2E2928C9542B [172.19.0.1:43266] disconnected.
+Mosquitto       | 1797695355: Client auto-D122C8BD-16F3-59E1-CF5C-72618E953A3D [172.19.0.1:43264] disconnected.
+Mosquitto       | 1797695355: New connection from 172.19.0.1:43280 on port 1883.
+Mosquitto       | 1797695355: New client connected from 172.19.0.1:43280 as auto-8D8A3077-1F42-C19E-7883-A3EB127B3FE7 (p4, c1, k60).
+Mosquitto       | 1797695356: New connection from 172.19.0.1:38220 on port 1883.
+Mosquitto       | 1797695356: New client connected from 172.19.0.1:38220 as auto-A69E1229-93AD-19C5-F441-AA7FDDC85C09 (p4, c1, k60).
+Mosquitto       | 1797695356: Client auto-A69E1229-93AD-19C5-F441-AA7FDDC85C09 [172.19.0.1:38220] disconnected.
+Mosquitto       | 1797695357: Client auto-8D8A3077-1F42-C19E-7883-A3EB127B3FE7 [172.19.0.1:43280] disconnected.
+Mosquitto       | 1797695361: New connection from 172.19.0.1:39311 on port 1883.
+Mosquitto       | 1797695361: Client 172.19.0.1 [172.19.0.1:39311] disconnected: connection closed by client.
+Mosquitto       | 1797695376: New connection from 172.19.0.1:40969 on port 1883.
+Mosquitto       | 1797695376: Client 172.19.0.1 [172.19.0.1:40969] disconnected: connection closed by client.
+Mosquitto       | 1797695396: New connection from 172.19.0.1:41403 on port 1883.
+Mosquitto       | 1797695396: Client 172.19.0.1 [172.19.0.1:41403] disconnected: connection closed by client.
+Mosquitto       | 1797695407: New connection from 172.19.0.1:40470 on port 1883.
+Mosquitto       | 1797695407: New client connected from 172.19.0.1:40470 as auto-96C839D2-6D4E-94B8-21F4-EC91861BE0BA (p4, c1, k60).
+Mosquitto       | 1797695407: Client auto-96C839D2-6D4E-94B8-21F4-EC91861BE0BA [172.19.0.1:40470] disconnected.
+Mosquitto       | 1797695422: New connection from 172.19.0.1:46871 on port 1883.
+Mosquitto       | 1797695422: Client 172.19.0.1 [172.19.0.1:46871] disconnected: connection closed by client.
+Mosquitto       | 1797695422: New connection from 172.19.0.1:36208 on port 1883.
+Mosquitto       | 1797695422: New client connected from 172.19.0.1:36208 as auto-5538E507-4265-D76E-9A18-AE0B710BE33A (p4, c1, k60).
+Mosquitto       | 1797695423: New connection from 172.19.0.1:36212 on port 1883.
+Mosquitto       | 1797695423: New client connected from 172.19.0.1:36212 as auto-90D08E34-297F-2D8D-968B-6FE00706FCE9 (p4, c1, k60).
+Mosquitto       | 1797695423: Client auto-90D08E34-297F-2D8D-968B-6FE00706FCE9 [172.19.0.1:36212] disconnected.
+Mosquitto       | 1797695423: Client auto-5538E507-4265-D76E-9A18-AE0B710BE33A [172.19.0.1:36208] disconnected.
+Mosquitto       | 1797695423: New connection from 172.19.0.1:36222 on port 1883.
+Mosquitto       | 1797695423: New client connected from 172.19.0.1:36222 as auto-8259EECC-FC58-716A-6B38-87A2A731E730 (p4, c1, k60).
+Mosquitto       | 1797695424: New connection from 172.19.0.1:36236 on port 1883.
+Mosquitto       | 1797695424: New client connected from 172.19.0.1:36236 as auto-9AA8FE00-5FF3-7DC6-B116-0755B95B1A67 (p4, c1, k60).
+Mosquitto       | 1797695424: Client auto-9AA8FE00-5FF3-7DC6-B116-0755B95B1A67 [172.19.0.1:36236] disconnected.
+Mosquitto       | 1797695425: Client auto-8259EECC-FC58-716A-6B38-87A2A731E730 [172.19.0.1:36222] disconnected.
+Mosquitto       | 1797695431: New connection from 172.19.0.1:36739 on port 1883.
+Mosquitto       | 1797695431: Client 172.19.0.1 [172.19.0.1:36739] disconnected: connection closed by client.
+Mosquitto       | 1797695441: New connection from 172.19.0.1:41675 on port 1883.
+Mosquitto       | 1797695441: Client 172.19.0.1 [172.19.0.1:41675] disconnected: connection closed by client.
+Mosquitto       | 1797695452: New connection from 172.19.0.1:38703 on port 1883.
+Mosquitto       | 1797695452: Client 172.19.0.1 [172.19.0.1:38703] disconnected: connection closed by client.
+Mosquitto       | 1797695452: New connection from 172.19.0.1:48434 on port 1883.
+Mosquitto       | 1797695452: New client connected from 172.19.0.1:48434 as auto-1112B0F4-6643-803E-CD70-A8083607042D (p4, c1, k60).
+Mosquitto       | 1797695453: New connection from 172.19.0.1:48444 on port 1883.
+Mosquitto       | 1797695453: New client connected from 172.19.0.1:48444 as auto-A7333082-294D-2F65-608F-72129EC92EFD (p4, c1, k60).
+Mosquitto       | 1797695453: Client auto-A7333082-294D-2F65-608F-72129EC92EFD [172.19.0.1:48444] disconnected.
+Mosquitto       | 1797695454: Client auto-1112B0F4-6643-803E-CD70-A8083607042D [172.19.0.1:48434] disconnected.
+Mosquitto       | 1797695454: New connection from 172.19.0.1:48446 on port 1883.
+Mosquitto       | 1797695454: New client connected from 172.19.0.1:48446 as auto-58D76B1C-9A21-C5B6-E15C-34FACD6DA841 (p4, c1, k60).
+Mosquitto       | 1797695454: Client auto-58D76B1C-9A21-C5B6-E15C-34FACD6DA841 [172.19.0.1:48446] disconnected.
+Mosquitto       | 1797695466: New connection from 172.19.0.1:33419 on port 1883.
+Mosquitto       | 1797695466: Client 172.19.0.1 [172.19.0.1:33419] disconnected: connection closed by client.
+Mosquitto       | 1797695469: New connection from 172.19.0.1:37852 on port 1883.
+Mosquitto       | 1797695469: New client connected from 172.19.0.1:37852 as auto-4AFF17B6-C7A7-80A3-0072-7F750CB78758 (p4, c1, k60).
+Mosquitto       | 1797695469: Client auto-4AFF17B6-C7A7-80A3-0072-7F750CB78758 [172.19.0.1:37852] disconnected.
+Mosquitto       | 1797695490: New connection from 172.19.0.1:34547 on port 1883.
+Mosquitto       | 1797695490: Client 172.19.0.1 [172.19.0.1:34547] disconnected: connection closed by client.
+Mosquitto       | 1797695490: New connection from 172.19.0.1:53378 on port 1883.
+Mosquitto       | 1797695490: New client connected from 172.19.0.1:53378 as auto-0E9862D6-B962-39A3-0965-52DC1C9C2254 (p4, c1, k60).
+Mosquitto       | 1797695491: New connection from 172.19.0.1:53388 on port 1883.
+Mosquitto       | 1797695491: New client connected from 172.19.0.1:53388 as auto-53288C04-DE58-7BCA-934F-520949D083A6 (p4, c1, k60).
+Mosquitto       | 1797695491: Client auto-53288C04-DE58-7BCA-934F-520949D083A6 [172.19.0.1:53388] disconnected.
+Mosquitto       | 1797695491: Client auto-0E9862D6-B962-39A3-0965-52DC1C9C2254 [172.19.0.1:53378] disconnected.
+Mosquitto       | 1797695491: New connection from 172.19.0.1:53398 on port 1883.
+Mosquitto       | 1797695491: New client connected from 172.19.0.1:53398 as auto-2A97C6E8-E385-29A0-0378-1030933B2035 (p4, c1, k60).
+Mosquitto       | 1797695492: New connection from 172.19.0.1:53412 on port 1883.
+Mosquitto       | 1797695492: New client connected from 172.19.0.1:53412 as auto-FE4483B0-8574-FB92-89DC-9A42C895310A (p4, c1, k60).
+Mosquitto       | 1797695492: Client auto-FE4483B0-8574-FB92-89DC-9A42C895310A [172.19.0.1:53412] disconnected.
+Mosquitto       | 1797695493: Client auto-2A97C6E8-E385-29A0-0378-1030933B2035 [172.19.0.1:53398] disconnected.
+Mosquitto       | 1797695501: New connection from 172.19.0.1:37555 on port 1883.
+Mosquitto       | 1797695501: Client 172.19.0.1 [172.19.0.1:37555] disconnected: connection closed by client.
+Mosquitto       | 1797695506: New connection from 172.19.0.1:34139 on port 1883.
+Mosquitto       | 1797695506: Client 172.19.0.1 [172.19.0.1:34139] disconnected: connection closed by client.
+Mosquitto       | 1797695531: New connection from 172.19.0.1:46642 on port 1883.
+Mosquitto       | 1797695531: New client connected from 172.19.0.1:46642 as auto-22571A63-8B7B-15B2-9615-D7FC11395D20 (p4, c1, k60).
+Mosquitto       | 1797695531: Client auto-22571A63-8B7B-15B2-9615-D7FC11395D20 [172.19.0.1:46642] disconnected.
+Mosquitto       | 1797695536: New connection from 172.19.0.1:45847 on port 1883.
+Mosquitto       | 1797695536: Client 172.19.0.1 [172.19.0.1:45847] disconnected: connection closed by client.
+Mosquitto       | 1797695559: New connection from 172.19.0.1:35535 on port 1883.
+Mosquitto       | 1797695559: Client 172.19.0.1 [172.19.0.1:35535] disconnected: connection closed by client.
+Mosquitto       | 1797695559: New connection from 172.19.0.1:55674 on port 1883.
+Mosquitto       | 1797695559: New client connected from 172.19.0.1:55674 as auto-825DCD2F-5CF3-E2EC-A22C-EA2349329CB5 (p4, c1, k60).
+Mosquitto       | 1797695560: New connection from 172.19.0.1:55676 on port 1883.
+Mosquitto       | 1797695560: New client connected from 172.19.0.1:55676 as auto-7508EB34-5AFA-29FE-4CE7-2F6E1FC89BC9 (p4, c1, k60).
+Mosquitto       | 1797695560: Client auto-7508EB34-5AFA-29FE-4CE7-2F6E1FC89BC9 [172.19.0.1:55676] disconnected.
+Mosquitto       | 1797695560: Client auto-825DCD2F-5CF3-E2EC-A22C-EA2349329CB5 [172.19.0.1:55674] disconnected.
+Mosquitto       | 1797695560: New connection from 172.19.0.1:55686 on port 1883.
+Mosquitto       | 1797695560: New client connected from 172.19.0.1:55686 as auto-9E335F5E-ECF3-9E5B-3E4D-298FA322BC64 (p4, c1, k60).
+Mosquitto       | 1797695561: New connection from 172.19.0.1:55702 on port 1883.
+Mosquitto       | 1797695561: New client connected from 172.19.0.1:55702 as auto-79083CC5-729C-16DE-39FC-F4A259780097 (p4, c1, k60).
+Mosquitto       | 1797695561: Client auto-79083CC5-729C-16DE-39FC-F4A259780097 [172.19.0.1:55702] disconnected.
+Mosquitto       | 1797695562: Client auto-9E335F5E-ECF3-9E5B-3E4D-298FA322BC64 [172.19.0.1:55686] disconnected.
+Mosquitto       | 1797695571: New connection from 172.19.0.1:36275 on port 1883.
+Mosquitto       | 1797695571: Client 172.19.0.1 [172.19.0.1:36275] disconnected: connection closed by client.
+Mosquitto       | 1797695571: New connection from 172.19.0.1:42483 on port 1883.
+Mosquitto       | 1797695571: Client 172.19.0.1 [172.19.0.1:42483] disconnected: connection closed by client.
+Mosquitto       | 1797695593: New connection from 172.19.0.1:37018 on port 1883.
+Mosquitto       | 1797695593: New client connected from 172.19.0.1:37018 as auto-A5B2C2DA-E504-D350-7448-5C571F833DF2 (p4, c1, k60).
+Mosquitto       | 1797695593: Client auto-A5B2C2DA-E504-D350-7448-5C571F833DF2 [172.19.0.1:37018] disconnected.
+Mosquitto       | 1797695607: New connection from 172.19.0.1:38881 on port 1883.
+Mosquitto       | 1797695607: Client 172.19.0.1 [172.19.0.1:38881] disconnected: connection closed by client.
+Mosquitto       | 1797695627: New connection from 172.19.0.1:45067 on port 1883.
+Mosquitto       | 1797695627: Client 172.19.0.1 [172.19.0.1:45067] disconnected: connection closed by client.
+Mosquitto       | 1797695627: New connection from 172.19.0.1:40934 on port 1883.
+Mosquitto       | 1797695627: New client connected from 172.19.0.1:40934 as auto-7706311F-D717-9DB2-A7C6-009E505DF537 (p4, c1, k60).
+Mosquitto       | 1797695628: New connection from 172.19.0.1:40938 on port 1883.
+Mosquitto       | 1797695628: New client connected from 172.19.0.1:40938 as auto-ED4133AD-A130-99E6-CD03-2E53114DD6B6 (p4, c1, k60).
+Mosquitto       | 1797695628: Client auto-ED4133AD-A130-99E6-CD03-2E53114DD6B6 [172.19.0.1:40938] disconnected.
+Mosquitto       | 1797695628: Client auto-7706311F-D717-9DB2-A7C6-009E505DF537 [172.19.0.1:40934] disconnected.
+Mosquitto       | 1797695628: New connection from 172.19.0.1:40954 on port 1883.
+Mosquitto       | 1797695628: New client connected from 172.19.0.1:40954 as auto-0604EE79-21A8-AEA0-0309-4433A940852E (p4, c1, k60).
+Mosquitto       | 1797695629: New connection from 172.19.0.1:40958 on port 1883.
+Mosquitto       | 1797695629: New client connected from 172.19.0.1:40958 as auto-E0BDD6A8-B96D-31B1-0257-D9A04DFDCE0A (p4, c1, k60).
+Mosquitto       | 1797695629: Client auto-E0BDD6A8-B96D-31B1-0257-D9A04DFDCE0A [172.19.0.1:40958] disconnected.
+Mosquitto       | 1797695630: Client auto-0604EE79-21A8-AEA0-0309-4433A940852E [172.19.0.1:40954] disconnected.
+Mosquitto       | 1797695636: New connection from 172.19.0.1:42641 on port 1883.
+Mosquitto       | 1797695636: Client 172.19.0.1 [172.19.0.1:42641] disconnected: connection closed by client.
+Mosquitto       | 1797695642: New connection from 172.19.0.1:41645 on port 1883.
+Mosquitto       | 1797695642: Client 172.19.0.1 [172.19.0.1:41645] disconnected: connection closed by client.
+Mosquitto       | 1797695655: New connection from 172.19.0.1:43550 on port 1883.
+Mosquitto       | 1797695655: New client connected from 172.19.0.1:43550 as auto-955EFA30-45E1-5749-C827-0563E0F56EA1 (p4, c1, k60).
+Mosquitto       | 1797695655: Client auto-955EFA30-45E1-5749-C827-0563E0F56EA1 [172.19.0.1:43550] disconnected.
+Mosquitto       | 1797695677: New connection from 172.19.0.1:44269 on port 1883.
+Mosquitto       | 1797695677: Client 172.19.0.1 [172.19.0.1:44269] disconnected: connection closed by client.
+Mosquitto       | 1797695695: New connection from 172.19.0.1:44027 on port 1883.
+Mosquitto       | 1797695695: Client 172.19.0.1 [172.19.0.1:44027] disconnected: connection closed by client.
+Mosquitto       | 1797695695: New connection from 172.19.0.1:45384 on port 1883.
+Mosquitto       | 1797695695: New client connected from 172.19.0.1:45384 as auto-A043C37E-AA1C-A953-A38C-69FDD6B33861 (p4, c1, k60).
+Mosquitto       | 1797695696: New connection from 172.19.0.1:45386 on port 1883.
+Mosquitto       | 1797695696: New client connected from 172.19.0.1:45386 as auto-F27B2360-3F4A-9E8F-181B-1D0D9C6E9C76 (p4, c1, k60).
+Mosquitto       | 1797695696: Client auto-F27B2360-3F4A-9E8F-181B-1D0D9C6E9C76 [172.19.0.1:45386] disconnected.
+Mosquitto       | 1797695696: Client auto-A043C37E-AA1C-A953-A38C-69FDD6B33861 [172.19.0.1:45384] disconnected.
+Mosquitto       | 1797695696: New connection from 172.19.0.1:48096 on port 1883.
+Mosquitto       | 1797695696: New client connected from 172.19.0.1:48096 as auto-AF8EE621-48E6-3B2F-C178-DDFFCADB7882 (p4, c1, k60).
+Mosquitto       | 1797695697: New connection from 172.19.0.1:48104 on port 1883.
+Mosquitto       | 1797695697: New client connected from 172.19.0.1:48104 as auto-DABCB70F-4CE8-A2A2-E568-4DDE66743FED (p4, c1, k60).
+Mosquitto       | 1797695697: Client auto-DABCB70F-4CE8-A2A2-E568-4DDE66743FED [172.19.0.1:48104] disconnected.
+Mosquitto       | 1797695698: Client auto-AF8EE621-48E6-3B2F-C178-DDFFCADB7882 [172.19.0.1:48096] disconnected.
+Mosquitto       | 1797695701: New connection from 172.19.0.1:39015 on port 1883.
+Mosquitto       | 1797695701: Client 172.19.0.1 [172.19.0.1:39015] disconnected: connection closed by client.
+Mosquitto       | 1797695712: New connection from 172.19.0.1:36347 on port 1883.
+Mosquitto       | 1797695712: Client 172.19.0.1 [172.19.0.1:36347] disconnected: connection closed by client.
+Mosquitto       | 1797695717: New connection from 172.19.0.1:56594 on port 1883.
+Mosquitto       | 1797695717: New client connected from 172.19.0.1:56594 as auto-726A0B62-5FFD-85E7-456C-74C3E7B2FC58 (p4, c1, k60).
+Mosquitto       | 1797695717: Client auto-726A0B62-5FFD-85E7-456C-74C3E7B2FC58 [172.19.0.1:56594] disconnected.
+Mosquitto       | 1797695747: New connection from 172.19.0.1:34555 on port 1883.
+Mosquitto       | 1797695747: Client 172.19.0.1 [172.19.0.1:34555] disconnected: connection closed by client.
+Mosquitto       | 1797695763: New connection from 172.19.0.1:36523 on port 1883.
+Mosquitto       | 1797695763: Client 172.19.0.1 [172.19.0.1:36523] disconnected: connection closed by client.
+Mosquitto       | 1797695763: New connection from 172.19.0.1:43982 on port 1883.
+Mosquitto       | 1797695763: New client connected from 172.19.0.1:43982 as auto-2730628D-2827-2B35-A292-04949E25EB33 (p4, c1, k60).
+Mosquitto       | 1797695764: New connection from 172.19.0.1:43988 on port 1883.
+Mosquitto       | 1797695764: New client connected from 172.19.0.1:43988 as auto-C06FBA19-CE6E-9F78-319D-DD578D89BB4E (p4, c1, k60).
+Mosquitto       | 1797695764: Client auto-C06FBA19-CE6E-9F78-319D-DD578D89BB4E [172.19.0.1:43988] disconnected.
+Mosquitto       | 1797695765: Client auto-2730628D-2827-2B35-A292-04949E25EB33 [172.19.0.1:43982] disconnected.
+Mosquitto       | 1797695765: New connection from 172.19.0.1:43998 on port 1883.
+Mosquitto       | 1797695765: New client connected from 172.19.0.1:43998 as auto-E59BC3D6-5F5D-03A7-F39B-C3A098CE3962 (p4, c1, k60).
+Mosquitto       | 1797695766: New connection from 172.19.0.1:58514 on port 1883.
+Mosquitto       | 1797695766: New client connected from 172.19.0.1:58514 as auto-4C656A14-A38A-D4F2-E4EA-441763FA8E40 (p4, c1, k60).
+Mosquitto       | 1797695766: Client auto-4C656A14-A38A-D4F2-E4EA-441763FA8E40 [172.19.0.1:58514] disconnected.
+Mosquitto       | 1797695766: Client auto-E59BC3D6-5F5D-03A7-F39B-C3A098CE3962 [172.19.0.1:43998] disconnected.
+Mosquitto       | 1797695766: New connection from 172.19.0.1:39051 on port 1883.
+Mosquitto       | 1797695766: Client 172.19.0.1 [172.19.0.1:39051] disconnected: connection closed by client.
+Mosquitto       | 1797695779: New connection from 172.19.0.1:47146 on port 1883.
+Mosquitto       | 1797695779: New client connected from 172.19.0.1:47146 as auto-23BAA80D-A1F2-24EB-EA27-8FBBB1275413 (p4, c1, k60).
+Mosquitto       | 1797695779: Client auto-23BAA80D-A1F2-24EB-EA27-8FBBB1275413 [172.19.0.1:47146] disconnected.
+Mosquitto       | 1797695779: New connection from 172.19.0.1:42535 on port 1883.
+Mosquitto       | 1797695779: Client 172.19.0.1 [172.19.0.1:42535] disconnected: connection closed by client.
+Mosquitto       | 1797695779: New connection from 172.19.0.1:36692 on port 1883.
+Mosquitto       | 1797695779: New client connected from 172.19.0.1:36692 as auto-E0119CEB-94D1-18D0-EEE5-22929D90AFB1 (p4, c1, k60).
+Mosquitto       | 1797695779: Client auto-E0119CEB-94D1-18D0-EEE5-22929D90AFB1 [172.19.0.1:36692] disconnected.
+Mosquitto       | 1797695782: New connection from 172.19.0.1:37307 on port 1883.
+Mosquitto       | 1797695782: Client 172.19.0.1 [172.19.0.1:37307] disconnected: connection closed by client.
+Mosquitto       | 1797695817: New connection from 172.19.0.1:43295 on port 1883.
+Mosquitto       | 1797695817: Client 172.19.0.1 [172.19.0.1:43295] disconnected: connection closed by client.
+Mosquitto       | 1797695831: New connection from 172.19.0.1:38913 on port 1883.
+Mosquitto       | 1797695831: Client 172.19.0.1 [172.19.0.1:38913] disconnected: connection closed by client.
+Mosquitto       | 1797695831: New connection from 172.19.0.1:56256 on port 1883.
+Mosquitto       | 1797695831: New client connected from 172.19.0.1:56256 as auto-B7EF48FF-86F9-1EE8-3A0D-D0B57CA16668 (p4, c1, k60).
+Mosquitto       | 1797695831: New connection from 172.19.0.1:34259 on port 1883.
+Mosquitto       | 1797695831: Client 172.19.0.1 [172.19.0.1:34259] disconnected: connection closed by client.
+Mosquitto       | 1797695832: New connection from 172.19.0.1:56266 on port 1883.
+Mosquitto       | 1797695832: New client connected from 172.19.0.1:56266 as auto-81BD0E77-9CA6-67E6-9BB7-C5A9EFBD85F3 (p4, c1, k60).
+Mosquitto       | 1797695832: Client auto-81BD0E77-9CA6-67E6-9BB7-C5A9EFBD85F3 [172.19.0.1:56266] disconnected.
+Mosquitto       | 1797695833: Client auto-B7EF48FF-86F9-1EE8-3A0D-D0B57CA16668 [172.19.0.1:56256] disconnected.
+Mosquitto       | 1797695833: New connection from 172.19.0.1:56268 on port 1883.
+Mosquitto       | 1797695833: New client connected from 172.19.0.1:56268 as auto-491DF4CD-15D9-1E61-B684-25A47866A5A7 (p4, c1, k60).
+Mosquitto       | 1797695834: New connection from 172.19.0.1:56282 on port 1883.
+Mosquitto       | 1797695834: New client connected from 172.19.0.1:56282 as auto-6AAED67D-035B-02E2-C3CF-8EFC2260100B (p4, c1, k60).
+Mosquitto       | 1797695834: Client auto-6AAED67D-035B-02E2-C3CF-8EFC2260100B [172.19.0.1:56282] disconnected.
+Mosquitto       | 1797695834: Client auto-491DF4CD-15D9-1E61-B684-25A47866A5A7 [172.19.0.1:56268] disconnected.
+Mosquitto       | 1797695841: New connection from 172.19.0.1:55238 on port 1883.
+Mosquitto       | 1797695841: New client connected from 172.19.0.1:55238 as auto-15D0BDD2-73B2-A5CB-76FB-4F59E175F12B (p4, c1, k60).
+Mosquitto       | 1797695841: Client auto-15D0BDD2-73B2-A5CB-76FB-4F59E175F12B [172.19.0.1:55238] disconnected.
+Mosquitto       | 1797695852: New connection from 172.19.0.1:46821 on port 1883.
+Mosquitto       | 1797695852: Client 172.19.0.1 [172.19.0.1:46821] disconnected: connection closed by client.
+Mosquitto       | 1797695887: New connection from 172.19.0.1:36685 on port 1883.
+Mosquitto       | 1797695887: Client 172.19.0.1 [172.19.0.1:36685] disconnected: connection closed by client.
+Mosquitto       | 1797695896: New connection from 172.19.0.1:43375 on port 1883.
+Mosquitto       | 1797695896: Client 172.19.0.1 [172.19.0.1:43375] disconnected: connection closed by client.
+Mosquitto       | 1797695899: New connection from 172.19.0.1:39767 on port 1883.
+Mosquitto       | 1797695899: Client 172.19.0.1 [172.19.0.1:39767] disconnected: connection closed by client.
+Mosquitto       | 1797695899: New connection from 172.19.0.1:40150 on port 1883.
+Mosquitto       | 1797695899: New client connected from 172.19.0.1:40150 as auto-321908AD-6D99-1C95-9B43-7B3B39C3B417 (p4, c1, k60).
+Mosquitto       | 1797695900: New connection from 172.19.0.1:40154 on port 1883.
+Mosquitto       | 1797695900: New client connected from 172.19.0.1:40154 as auto-AC28E248-0DB5-AC44-F0A3-3D7BA104473D (p4, c1, k60).
+Mosquitto       | 1797695900: Client auto-AC28E248-0DB5-AC44-F0A3-3D7BA104473D [172.19.0.1:40154] disconnected.
+Mosquitto       | 1797695901: Client auto-321908AD-6D99-1C95-9B43-7B3B39C3B417 [172.19.0.1:40150] disconnected.
+Mosquitto       | 1797695901: New connection from 172.19.0.1:40160 on port 1883.
+Mosquitto       | 1797695901: New client connected from 172.19.0.1:40160 as auto-E04EF76D-CEC2-59FA-CEAC-D7C10F6750D6 (p4, c1, k60).
+Mosquitto       | 1797695902: New connection from 172.19.0.1:40162 on port 1883.
+Mosquitto       | 1797695902: New client connected from 172.19.0.1:40162 as auto-A31A01CB-5116-48FE-C2D6-D70C302C81DE (p4, c1, k60).
+Mosquitto       | 1797695902: Client auto-A31A01CB-5116-48FE-C2D6-D70C302C81DE [172.19.0.1:40162] disconnected.
+Mosquitto       | 1797695902: Client auto-E04EF76D-CEC2-59FA-CEAC-D7C10F6750D6 [172.19.0.1:40160] disconnected.
+Mosquitto       | 1797695903: New connection from 172.19.0.1:50550 on port 1883.
+Mosquitto       | 1797695903: New client connected from 172.19.0.1:50550 as auto-C863957D-78C2-A3B6-C8C7-644F54B26B93 (p4, c1, k60).
+Mosquitto       | 1797695903: Client auto-C863957D-78C2-A3B6-C8C7-644F54B26B93 [172.19.0.1:50550] disconnected.
+Mosquitto       | 1797695922: New connection from 172.19.0.1:42755 on port 1883.
+Mosquitto       | 1797695922: Client 172.19.0.1 [172.19.0.1:42755] disconnected: connection closed by client.
+Mosquitto       | 1797695957: New connection from 172.19.0.1:41339 on port 1883.
+Mosquitto       | 1797695957: Client 172.19.0.1 [172.19.0.1:41339] disconnected: connection closed by client.
+Mosquitto       | 1797695961: New connection from 172.19.0.1:45621 on port 1883.
+Mosquitto       | 1797695961: Client 172.19.0.1 [172.19.0.1:45621] disconnected: connection closed by client.
+Mosquitto       | 1797695965: New connection from 172.19.0.1:35264 on port 1883.
+Mosquitto       | 1797695965: New client connected from 172.19.0.1:35264 as auto-486B86F7-02B3-731A-F20A-CFA0C5C2FC21 (p4, c1, k60).
+Mosquitto       | 1797695965: Client auto-486B86F7-02B3-731A-F20A-CFA0C5C2FC21 [172.19.0.1:35264] disconnected.
+Mosquitto       | 1797695967: New connection from 172.19.0.1:34287 on port 1883.
+Mosquitto       | 1797695967: Client 172.19.0.1 [172.19.0.1:34287] disconnected: connection closed by client.
+Mosquitto       | 1797695967: New connection from 172.19.0.1:53116 on port 1883.
+Mosquitto       | 1797695967: New client connected from 172.19.0.1:53116 as auto-C5EDAF12-5EE5-450A-81F6-0155295576CE (p4, c1, k60).
+Mosquitto       | 1797695968: New connection from 172.19.0.1:53126 on port 1883.
+Mosquitto       | 1797695968: New client connected from 172.19.0.1:53126 as auto-AEC508EF-529A-DC5D-3E3D-F0DFC2C0EC36 (p4, c1, k60).
+Mosquitto       | 1797695968: Client auto-AEC508EF-529A-DC5D-3E3D-F0DFC2C0EC36 [172.19.0.1:53126] disconnected.
+Mosquitto       | 1797695968: Client auto-C5EDAF12-5EE5-450A-81F6-0155295576CE [172.19.0.1:53116] disconnected.
+Mosquitto       | 1797695968: New connection from 172.19.0.1:53130 on port 1883.
+Mosquitto       | 1797695968: New client connected from 172.19.0.1:53130 as auto-4BE2AE9D-70B4-590E-E3CD-F09CC182495D (p4, c1, k60).
+Mosquitto       | 1797695969: New connection from 172.19.0.1:53144 on port 1883.
+Mosquitto       | 1797695969: New client connected from 172.19.0.1:53144 as auto-C13F481A-2B2D-F2AC-6306-0E96451160AD (p4, c1, k60).
+Mosquitto       | 1797695969: Client auto-C13F481A-2B2D-F2AC-6306-0E96451160AD [172.19.0.1:53144] disconnected.
+Mosquitto       | 1797695970: Client auto-4BE2AE9D-70B4-590E-E3CD-F09CC182495D [172.19.0.1:53130] disconnected.
+Mosquitto       | 1797695992: New connection from 172.19.0.1:44065 on port 1883.
+Mosquitto       | 1797695992: Client 172.19.0.1 [172.19.0.1:44065] disconnected: connection closed by client.
+Mosquitto       | 1797696026: New connection from 172.19.0.1:39879 on port 1883.
+Mosquitto       | 1797696026: Client 172.19.0.1 [172.19.0.1:39879] disconnected: connection closed by client.
+Mosquitto       | 1797696027: New connection from 172.19.0.1:58240 on port 1883.
+Mosquitto       | 1797696027: New client connected from 172.19.0.1:58240 as auto-A5399E85-0A40-C82C-8E30-DEB89826F78D (p4, c1, k60).
+Mosquitto       | 1797696027: New connection from 172.19.0.1:36397 on port 1883.
+Mosquitto       | 1797696027: Client 172.19.0.1 [172.19.0.1:36397] disconnected: connection closed by client.
+Mosquitto       | 1797696027: Client auto-A5399E85-0A40-C82C-8E30-DEB89826F78D [172.19.0.1:58240] disconnected.
+Mosquitto       | 1797696035: New connection from 172.19.0.1:46393 on port 1883.
+Mosquitto       | 1797696035: Client 172.19.0.1 [172.19.0.1:46393] disconnected: connection closed by client.
+Mosquitto       | 1797696035: New connection from 172.19.0.1:57070 on port 1883.
+Mosquitto       | 1797696035: New client connected from 172.19.0.1:57070 as auto-F2CA149D-40CC-A63E-F952-06B87C2B869D (p4, c1, k60).
+Mosquitto       | 1797696036: New connection from 172.19.0.1:51842 on port 1883.
+Mosquitto       | 1797696036: New client connected from 172.19.0.1:51842 as auto-24CFC020-FAC9-5586-6DE4-96A0CAD4C32F (p4, c1, k60).
+Mosquitto       | 1797696036: Client auto-24CFC020-FAC9-5586-6DE4-96A0CAD4C32F [172.19.0.1:51842] disconnected.
+Mosquitto       | 1797696036: Client auto-F2CA149D-40CC-A63E-F952-06B87C2B869D [172.19.0.1:57070] disconnected.
+Mosquitto       | 1797696036: New connection from 172.19.0.1:51850 on port 1883.
+Mosquitto       | 1797696036: New client connected from 172.19.0.1:51850 as auto-19CAE8A8-C204-481B-099D-270F7C82E6C9 (p4, c1, k60).
+Mosquitto       | 1797696037: New connection from 172.19.0.1:51854 on port 1883.
+Mosquitto       | 1797696037: New client connected from 172.19.0.1:51854 as auto-142B5FA9-A9D2-36ED-C8A1-71E3AA20BC09 (p4, c1, k60).
+Mosquitto       | 1797696037: Client auto-142B5FA9-A9D2-36ED-C8A1-71E3AA20BC09 [172.19.0.1:51854] disconnected.
+Mosquitto       | 1797696038: Client auto-19CAE8A8-C204-481B-099D-270F7C82E6C9 [172.19.0.1:51850] disconnected.
+Mosquitto       | 1797696062: New connection from 172.19.0.1:33301 on port 1883.
+Mosquitto       | 1797696062: Client 172.19.0.1 [172.19.0.1:33301] disconnected: connection closed by client.
+Mosquitto       | 1797696065: New connection from 172.19.0.1:41997 on port 1883.
+Mosquitto       | 1797696065: Client 172.19.0.1 [172.19.0.1:41997] disconnected: connection closed by client.
+Mosquitto       | 1797696065: New connection from 172.19.0.1:34564 on port 1883.
+Mosquitto       | 1797696065: New client connected from 172.19.0.1:34564 as auto-9DC75879-5CEE-2B09-B5DE-493E759AE947 (p4, c1, k60).
+Mosquitto       | 1797696066: New connection from 172.19.0.1:34572 on port 1883.
+Mosquitto       | 1797696066: New client connected from 172.19.0.1:34572 as auto-2B2F12FB-7E20-DED9-40C6-645C9C469B06 (p4, c1, k60).
+Mosquitto       | 1797696066: Client auto-2B2F12FB-7E20-DED9-40C6-645C9C469B06 [172.19.0.1:34572] disconnected.
+Mosquitto       | 1797696066: Client auto-9DC75879-5CEE-2B09-B5DE-493E759AE947 [172.19.0.1:34564] disconnected.
+Mosquitto       | 1797696066: New connection from 172.19.0.1:34584 on port 1883.
+Mosquitto       | 1797696066: New client connected from 172.19.0.1:34584 as auto-5EF95CDA-A4C8-07B4-80CA-7A9964FF2126 (p4, c1, k60).
+Mosquitto       | 1797696066: Client auto-5EF95CDA-A4C8-07B4-80CA-7A9964FF2126 [172.19.0.1:34584] disconnected.
+Mosquitto       | 1797696089: New connection from 172.19.0.1:53212 on port 1883.
+Mosquitto       | 1797696089: New client connected from 172.19.0.1:53212 as auto-8939816E-ADF2-0835-E14C-CC06B2157645 (p4, c1, k60).
+Mosquitto       | 1797696089: Client auto-8939816E-ADF2-0835-E14C-CC06B2157645 [172.19.0.1:53212] disconnected.
+Mosquitto       | 1797696091: New connection from 172.19.0.1:33767 on port 1883.
+Mosquitto       | 1797696091: Client 172.19.0.1 [172.19.0.1:33767] disconnected: connection closed by client.
+Mosquitto       | 1797696097: New connection from 172.19.0.1:40059 on port 1883.
+Mosquitto       | 1797696097: Client 172.19.0.1 [172.19.0.1:40059] disconnected: connection closed by client.
+Mosquitto       | 1797696103: New connection from 172.19.0.1:38287 on port 1883.
+Mosquitto       | 1797696103: Client 172.19.0.1 [172.19.0.1:38287] disconnected: connection closed by client.
+Mosquitto       | 1797696103: New connection from 172.19.0.1:36456 on port 1883.
+Mosquitto       | 1797696103: New client connected from 172.19.0.1:36456 as auto-1F510D19-0114-0CED-81E9-DFF2C2EAF535 (p4, c1, k60).
+Mosquitto       | 1797696104: New connection from 172.19.0.1:36466 on port 1883.
+Mosquitto       | 1797696104: New client connected from 172.19.0.1:36466 as auto-52C4A377-6A4A-2C8E-9479-89EBA680BCC4 (p4, c1, k60).
+Mosquitto       | 1797696104: Client auto-52C4A377-6A4A-2C8E-9479-89EBA680BCC4 [172.19.0.1:36466] disconnected.
+Mosquitto       | 1797696105: Client auto-1F510D19-0114-0CED-81E9-DFF2C2EAF535 [172.19.0.1:36456] disconnected.
+Mosquitto       | 1797696105: New connection from 172.19.0.1:36470 on port 1883.
+Mosquitto       | 1797696105: New client connected from 172.19.0.1:36470 as auto-26898EAA-6B14-AAAA-FAC4-0B7839208103 (p4, c1, k60).
+Mosquitto       | 1797696106: New connection from 172.19.0.1:46066 on port 1883.
+Mosquitto       | 1797696106: New client connected from 172.19.0.1:46066 as auto-B066BF33-9976-106D-DFF9-EB52FCC5653C (p4, c1, k60).
+Mosquitto       | 1797696106: Client auto-B066BF33-9976-106D-DFF9-EB52FCC5653C [172.19.0.1:46066] disconnected.
+Mosquitto       | 1797696106: Client auto-26898EAA-6B14-AAAA-FAC4-0B7839208103 [172.19.0.1:36470] disconnected.
+Mosquitto       | 1797696132: New connection from 172.19.0.1:37443 on port 1883.
+Mosquitto       | 1797696132: Client 172.19.0.1 [172.19.0.1:37443] disconnected: connection closed by client.
+Mosquitto       | 1797696151: New connection from 172.19.0.1:38138 on port 1883.
+Mosquitto       | 1797696151: New client connected from 172.19.0.1:38138 as auto-34C7DB3D-F681-FDFE-0681-BE4D35740DA9 (p4, c1, k60).
+Mosquitto       | 1797696151: Client auto-34C7DB3D-F681-FDFE-0681-BE4D35740DA9 [172.19.0.1:38138] disconnected.
+Mosquitto       | 1797696156: New connection from 172.19.0.1:38703 on port 1883.
+Mosquitto       | 1797696156: Client 172.19.0.1 [172.19.0.1:38703] disconnected: connection closed by client.
+Mosquitto       | 1797696167: New connection from 172.19.0.1:38049 on port 1883.
+Mosquitto       | 1797696167: Client 172.19.0.1 [172.19.0.1:38049] disconnected: connection closed by client.
+Mosquitto       | 1797696172: New connection from 172.19.0.1:45553 on port 1883.
+Mosquitto       | 1797696172: Client 172.19.0.1 [172.19.0.1:45553] disconnected: connection closed by client.
+Mosquitto       | 1797696172: New connection from 172.19.0.1:45486 on port 1883.
+Mosquitto       | 1797696172: New client connected from 172.19.0.1:45486 as auto-E60ED79A-2131-96C4-353F-7BBFBEFF1C4D (p4, c1, k60).
+Mosquitto       | 1797696173: New connection from 172.19.0.1:45498 on port 1883.
+Mosquitto       | 1797696173: New client connected from 172.19.0.1:45498 as auto-5208C8C5-602B-713A-A11B-047E61987C0D (p4, c1, k60).
+Mosquitto       | 1797696173: Client auto-5208C8C5-602B-713A-A11B-047E61987C0D [172.19.0.1:45498] disconnected.
+Mosquitto       | 1797696173: Client auto-E60ED79A-2131-96C4-353F-7BBFBEFF1C4D [172.19.0.1:45486] disconnected.
+Mosquitto       | 1797696173: New connection from 172.19.0.1:45502 on port 1883.
+Mosquitto       | 1797696173: New client connected from 172.19.0.1:45502 as auto-65A71B89-E2B4-A08C-4DAB-2820F2825247 (p4, c1, k60).
+Mosquitto       | 1797696174: New connection from 172.19.0.1:45508 on port 1883.
+Mosquitto       | 1797696174: New client connected from 172.19.0.1:45508 as auto-CDEBBB6E-CFC1-5120-B2AB-694631688CC9 (p4, c1, k60).
+Mosquitto       | 1797696174: Client auto-CDEBBB6E-CFC1-5120-B2AB-694631688CC9 [172.19.0.1:45508] disconnected.
+Mosquitto       | 1797696175: Client auto-65A71B89-E2B4-A08C-4DAB-2820F2825247 [172.19.0.1:45502] disconnected.
+Mosquitto       | 1797696202: New connection from 172.19.0.1:41299 on port 1883.
+Mosquitto       | 1797696202: Client 172.19.0.1 [172.19.0.1:41299] disconnected: connection closed by client.
+Mosquitto       | 1797696213: New connection from 172.19.0.1:43414 on port 1883.
+Mosquitto       | 1797696213: New client connected from 172.19.0.1:43414 as auto-7F50AA07-17EE-F896-16AE-D7A1F6077C16 (p4, c1, k60).
+Mosquitto       | 1797696213: Client auto-7F50AA07-17EE-F896-16AE-D7A1F6077C16 [172.19.0.1:43414] disconnected.
+Mosquitto       | 1797696221: New connection from 172.19.0.1:43317 on port 1883.
+Mosquitto       | 1797696221: Client 172.19.0.1 [172.19.0.1:43317] disconnected: connection closed by client.
+Mosquitto       | 1797696237: New connection from 172.19.0.1:35207 on port 1883.
+Mosquitto       | 1797696237: Client 172.19.0.1 [172.19.0.1:35207] disconnected: connection closed by client.
+Mosquitto       | 1797696240: New connection from 172.19.0.1:37907 on port 1883.
+Mosquitto       | 1797696240: Client 172.19.0.1 [172.19.0.1:37907] disconnected: connection closed by client.
+Mosquitto       | 1797696240: New connection from 172.19.0.1:44370 on port 1883.
+Mosquitto       | 1797696240: New client connected from 172.19.0.1:44370 as auto-50D6FC9B-A7C4-2076-B69C-45DB0DC6C0CC (p4, c1, k60).
+Mosquitto       | 1797696241: New connection from 172.19.0.1:44380 on port 1883.
+Mosquitto       | 1797696241: New client connected from 172.19.0.1:44380 as auto-58578036-0B0B-1DBA-C197-1C662E397AFB (p4, c1, k60).
+Mosquitto       | 1797696241: Client auto-58578036-0B0B-1DBA-C197-1C662E397AFB [172.19.0.1:44380] disconnected.
+Mosquitto       | 1797696242: Client auto-50D6FC9B-A7C4-2076-B69C-45DB0DC6C0CC [172.19.0.1:44370] disconnected.
+Mosquitto       | 1797696242: New connection from 172.19.0.1:44396 on port 1883.
+Mosquitto       | 1797696242: New client connected from 172.19.0.1:44396 as auto-3B514A16-E9E8-6360-E96F-E080C35A3889 (p4, c1, k60).
+Mosquitto       | 1797696243: New connection from 172.19.0.1:44400 on port 1883.
+Mosquitto       | 1797696243: New client connected from 172.19.0.1:44400 as auto-2C9AD0B6-51A8-7AC5-ED39-0FEFFA398A97 (p4, c1, k60).
+Mosquitto       | 1797696243: Client auto-2C9AD0B6-51A8-7AC5-ED39-0FEFFA398A97 [172.19.0.1:44400] disconnected.
+Mosquitto       | 1797696243: Client auto-3B514A16-E9E8-6360-E96F-E080C35A3889 [172.19.0.1:44396] disconnected.
+Mosquitto       | 1797696272: New connection from 172.19.0.1:40577 on port 1883.
+Mosquitto       | 1797696272: Client 172.19.0.1 [172.19.0.1:40577] disconnected: connection closed by client.
+Mosquitto       | 1797696275: New connection from 172.19.0.1:58788 on port 1883.
+Mosquitto       | 1797696275: New client connected from 172.19.0.1:58788 as auto-1B251B52-1EA5-3961-81DD-4AD867F9FFBB (p4, c1, k60).
+Mosquitto       | 1797696275: Client auto-1B251B52-1EA5-3961-81DD-4AD867F9FFBB [172.19.0.1:58788] disconnected.
+Mosquitto       | 1797696286: New connection from 172.19.0.1:37815 on port 1883.
+Mosquitto       | 1797696286: Client 172.19.0.1 [172.19.0.1:37815] disconnected: connection closed by client.
+Mosquitto       | 1797696307: New connection from 172.19.0.1:43345 on port 1883.
+Mosquitto       | 1797696307: Client 172.19.0.1 [172.19.0.1:43345] disconnected: connection closed by client.
+Mosquitto       | 1797696308: New connection from 172.19.0.1:41739 on port 1883.
+Mosquitto       | 1797696308: Client 172.19.0.1 [172.19.0.1:41739] disconnected: connection closed by client.
+Mosquitto       | 1797696308: New connection from 172.19.0.1:56642 on port 1883.
+Mosquitto       | 1797696308: New client connected from 172.19.0.1:56642 as auto-083A9D9F-D7A3-D4B0-27DA-8498262557B1 (p4, c1, k60).
+Mosquitto       | 1797696309: New connection from 172.19.0.1:56654 on port 1883.
+Mosquitto       | 1797696309: New client connected from 172.19.0.1:56654 as auto-7DB005FB-8C2B-E161-2430-82264646A748 (p4, c1, k60).
+Mosquitto       | 1797696309: Client auto-7DB005FB-8C2B-E161-2430-82264646A748 [172.19.0.1:56654] disconnected.
+Mosquitto       | 1797696310: Client auto-083A9D9F-D7A3-D4B0-27DA-8498262557B1 [172.19.0.1:56642] disconnected.
+Mosquitto       | 1797696310: New connection from 172.19.0.1:56662 on port 1883.
+Mosquitto       | 1797696310: New client connected from 172.19.0.1:56662 as auto-9AF26E49-6AE6-DF01-0591-C4C273B93637 (p4, c1, k60).
+Mosquitto       | 1797696311: New connection from 172.19.0.1:56668 on port 1883.
+Mosquitto       | 1797696311: New client connected from 172.19.0.1:56668 as auto-059B458E-75FA-2838-9705-C458D66ED756 (p4, c1, k60).
+Mosquitto       | 1797696311: Client auto-059B458E-75FA-2838-9705-C458D66ED756 [172.19.0.1:56668] disconnected.
+Mosquitto       | 1797696311: Client auto-9AF26E49-6AE6-DF01-0591-C4C273B93637 [172.19.0.1:56662] disconnected.
+Mosquitto       | 1797696337: New connection from 172.19.0.1:43924 on port 1883.
+Mosquitto       | 1797696337: New client connected from 172.19.0.1:43924 as auto-164EEB98-CF56-8036-1051-B3EA4D27F30F (p4, c1, k60).
+Mosquitto       | 1797696337: Client auto-164EEB98-CF56-8036-1051-B3EA4D27F30F [172.19.0.1:43924] disconnected.
+Mosquitto       | 1797696342: New connection from 172.19.0.1:41681 on port 1883.
+Mosquitto       | 1797696342: Client 172.19.0.1 [172.19.0.1:41681] disconnected: connection closed by client.
+Mosquitto       | 1797696347: New connection from 10.0.0.5:40090 on port 9001.
+Mosquitto       | 1797696347: New client connected from 10.0.0.5:40090 as mb_xmmRfbX5md-uNKZatwBwbg (p4, c1, k10).
+Mosquitto       | 1797696351: New connection from 172.19.0.1:45823 on port 1883.
+Mosquitto       | 1797696351: Client 172.19.0.1 [172.19.0.1:45823] disconnected: connection closed by client.
+Mosquitto       | 1797696376: New connection from 172.19.0.1:44705 on port 1883.
+Mosquitto       | 1797696376: Client 172.19.0.1 [172.19.0.1:44705] disconnected: connection closed by client.
+Mosquitto       | 1797696376: New connection from 172.19.0.1:54240 on port 1883.
+Mosquitto       | 1797696376: New client connected from 172.19.0.1:54240 as auto-01581032-F700-BC0C-1FCC-923D2766124E (p4, c1, k60).
+Mosquitto       | 1797696377: New connection from 172.19.0.1:54248 on port 1883.
+Mosquitto       | 1797696377: New client connected from 172.19.0.1:54248 as auto-A0DF70FE-255B-C88C-2548-40D8524C195F (p4, c1, k60).
+Mosquitto       | 1797696377: Client auto-A0DF70FE-255B-C88C-2548-40D8524C195F [172.19.0.1:54248] disconnected.
+Mosquitto       | 1797696377: Client auto-01581032-F700-BC0C-1FCC-923D2766124E [172.19.0.1:54240] disconnected.
+Mosquitto       | 1797696377: New connection from 172.19.0.1:54264 on port 1883.
+Mosquitto       | 1797696377: New client connected from 172.19.0.1:54264 as auto-BF523BC6-E84C-89B9-A216-69D9949F379E (p4, c1, k60).
+Mosquitto       | 1797696377: New connection from 172.19.0.1:41469 on port 1883.
+Mosquitto       | 1797696377: Client 172.19.0.1 [172.19.0.1:41469] disconnected: connection closed by client.
+Mosquitto       | 1797696378: New connection from 172.19.0.1:54274 on port 1883.
+Mosquitto       | 1797696378: New client connected from 172.19.0.1:54274 as auto-86EB325F-F6BA-EB31-62B9-C67D6CA31226 (p4, c1, k60).
+Mosquitto       | 1797696378: Client auto-86EB325F-F6BA-EB31-62B9-C67D6CA31226 [172.19.0.1:54274] disconnected.
+Mosquitto       | 1797696379: Client auto-BF523BC6-E84C-89B9-A216-69D9949F379E [172.19.0.1:54264] disconnected.
+Mosquitto       | 1797696391: New connection from 172.19.0.1:34233 on port 1883.
+Mosquitto       | 1797696391: Client 172.19.0.1 [172.19.0.1:34233] disconnected: connection closed by client.
+Mosquitto       | 1797696391: New connection from 172.19.0.1:39496 on port 1883.
+Mosquitto       | 1797696391: New client connected from 172.19.0.1:39496 as auto-08B1DDE4-80C1-3768-D16B-200C298978EE (p4, c1, k60).
+Mosquitto       | 1797696391: Client auto-08B1DDE4-80C1-3768-D16B-200C298978EE [172.19.0.1:39496] disconnected.
+Mosquitto       | 1797696399: New connection from 172.19.0.1:46180 on port 1883.
+Mosquitto       | 1797696399: New client connected from 172.19.0.1:46180 as auto-91D44C4D-1437-CF7D-68CC-C44BDC0C9E7A (p4, c1, k60).
+Mosquitto       | 1797696399: Client auto-91D44C4D-1437-CF7D-68CC-C44BDC0C9E7A [172.19.0.1:46180] disconnected.
+Mosquitto       | 1797696412: New connection from 172.19.0.1:36365 on port 1883.
+Mosquitto       | 1797696412: Client 172.19.0.1 [172.19.0.1:36365] disconnected: connection closed by client.
+Mosquitto       | 1797696416: New connection from 172.19.0.1:37443 on port 1883.
+Mosquitto       | 1797696416: Client 172.19.0.1 [172.19.0.1:37443] disconnected: connection closed by client.
+Mosquitto       | 1797696420: New connection from 10.0.0.5:40158 on port 9001.
+Mosquitto       | 1797696420: New client connected from 10.0.0.5:40158 as mb_TOk__VkED7U_2IgXavOEzw (p4, c1, k10).
+Mosquitto       | 1797696431: Client mb_xmmRfbX5md-uNKZatwBwbg [10.0.0.5:40090] disconnected: exceeded timeout.
+Mosquitto       | 1797696444: New connection from 172.19.0.1:37295 on port 1883.
+Mosquitto       | 1797696444: Client 172.19.0.1 [172.19.0.1:37295] disconnected: connection closed by client.
+Mosquitto       | 1797696444: New connection from 172.19.0.1:41094 on port 1883.
+Mosquitto       | 1797696444: New client connected from 172.19.0.1:41094 as auto-E357F237-EC39-F29B-9B63-3AF74AD36191 (p4, c1, k60).
+Mosquitto       | 1797696445: New connection from 172.19.0.1:41100 on port 1883.
+Mosquitto       | 1797696445: New client connected from 172.19.0.1:41100 as auto-C186D200-9598-5341-5FB0-99D2E1FAB6E1 (p4, c1, k60).
+Mosquitto       | 1797696445: Client auto-C186D200-9598-5341-5FB0-99D2E1FAB6E1 [172.19.0.1:41100] disconnected.
+Mosquitto       | 1797696446: Client auto-E357F237-EC39-F29B-9B63-3AF74AD36191 [172.19.0.1:41094] disconnected.
+Mosquitto       | 1797696446: New connection from 172.19.0.1:56964 on port 1883.
+Mosquitto       | 1797696446: New client connected from 172.19.0.1:56964 as auto-6CD24A58-B786-943E-4E62-6DE6130E7B7F (p4, c1, k60).
+Mosquitto       | 1797696447: New connection from 172.19.0.1:56966 on port 1883.
+Mosquitto       | 1797696447: New client connected from 172.19.0.1:56966 as auto-62231E95-8E81-8C7C-FDC9-A1656B820B94 (p4, c1, k60).
+Mosquitto       | 1797696447: Client auto-62231E95-8E81-8C7C-FDC9-A1656B820B94 [172.19.0.1:56966] disconnected.
+Mosquitto       | 1797696447: New connection from 172.19.0.1:35557 on port 1883.
+Mosquitto       | 1797696447: Client 172.19.0.1 [172.19.0.1:35557] disconnected: connection closed by client.
+Mosquitto       | 1797696448: Client auto-6CD24A58-B786-943E-4E62-6DE6130E7B7F [172.19.0.1:56964] disconnected.
+Mosquitto       | 1797696461: New connection from 172.19.0.1:53952 on port 1883.
+Mosquitto       | 1797696461: New client connected from 172.19.0.1:53952 as auto-C70599C3-52CE-C5E9-057B-739C7DF052FD (p4, c1, k60).
+Mosquitto       | 1797696461: Client auto-C70599C3-52CE-C5E9-057B-739C7DF052FD [172.19.0.1:53952] disconnected.
+Mosquitto       | 1797696481: New connection from 172.19.0.1:33729 on port 1883.
+Mosquitto       | 1797696481: Client 172.19.0.1 [172.19.0.1:33729] disconnected: connection closed by client.
+Mosquitto       | 1797696482: New connection from 172.19.0.1:44149 on port 1883.
+Mosquitto       | 1797696482: Client 172.19.0.1 [172.19.0.1:44149] disconnected: connection closed by client.
+Mosquitto       | 1797696510: Client mb_TOk__VkED7U_2IgXavOEzw [10.0.0.5:40158] disconnected: exceeded timeout.
+Mosquitto       | 1797696513: New connection from 172.19.0.1:38421 on port 1883.
+Mosquitto       | 1797696513: Client 172.19.0.1 [172.19.0.1:38421] disconnected: connection closed by client.
+Mosquitto       | 1797696513: New connection from 172.19.0.1:47992 on port 1883.
+Mosquitto       | 1797696513: New client connected from 172.19.0.1:47992 as auto-AD090055-8684-2A49-3B63-47F4596A789A (p4, c1, k60).
+Mosquitto       | 1797696514: New connection from 172.19.0.1:48000 on port 1883.
+Mosquitto       | 1797696514: New client connected from 172.19.0.1:48000 as auto-556CA53B-8DD4-32A6-57F6-D4B5114E4F60 (p4, c1, k60).
+Mosquitto       | 1797696514: Client auto-556CA53B-8DD4-32A6-57F6-D4B5114E4F60 [172.19.0.1:48000] disconnected.
+Mosquitto       | 1797696515: Client auto-AD090055-8684-2A49-3B63-47F4596A789A [172.19.0.1:47992] disconnected.
+Mosquitto       | 1797696515: New connection from 172.19.0.1:48016 on port 1883.
+Mosquitto       | 1797696515: New client connected from 172.19.0.1:48016 as auto-322C78C4-534E-5777-4F20-743B8341B6DD (p4, c1, k60).
+Mosquitto       | 1797696516: New connection from 172.19.0.1:35314 on port 1883.
+Mosquitto       | 1797696516: New client connected from 172.19.0.1:35314 as auto-66DE7321-BBD7-5097-2DAF-51018B2F69A1 (p4, c1, k60).
+Mosquitto       | 1797696516: Client auto-66DE7321-BBD7-5097-2DAF-51018B2F69A1 [172.19.0.1:35314] disconnected.
+Mosquitto       | 1797696516: Client auto-322C78C4-534E-5777-4F20-743B8341B6DD [172.19.0.1:48016] disconnected.
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:36 +0000] "GET / HTTP/1.1" 200 654 "-" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:36 +0000] "GET /flutter_bootstrap.js HTTP/1.1" 200 3804 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+Mosquitto       | 1797696517: New connection from 172.19.0.1:34485 on port 1883.
+Mosquitto       | 1797696517: Client 172.19.0.1 [172.19.0.1:34485] disconnected: connection closed by client.
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:37 +0000] "GET /main.dart.js HTTP/1.1" 200 848532 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:37 +0000] "GET /manifest.json HTTP/1.1" 200 309 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:39 +0000] "GET /assets/FontManifest.json HTTP/1.1" 200 226 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:40 +0000] "GET /assets/fonts/MaterialIcons-Regular.otf HTTP/1.1" 200 9780 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:40 +0000] "GET /assets/assets/google_fonts/Roboto-Regular.ttf HTTP/1.1" 200 168260 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:40 +0000] "GET /assets/packages/cupertino_icons/assets/CupertinoIcons.ttf HTTP/1.1" 200 1472 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:40 +0000] "GET /assets/packages/geekyants_flutter_gauges/assets/fonts/Roboto-Regular.ttf HTTP/1.1" 200 168260 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+OpenMowerApp    | 10.0.0.5 - - [19/Dec/2026:16:08:40 +0000] "GET /assets/packages/flutter_material_design_icons/assets/materialdesignicons-webfont.ttf HTTP/1.1" 200 1056428 "http://10.0.0.9:8080/" "Mozilla/5.0 (Android 10; Mobile; rv:143.0) Gecko/143.0 Firefox/143.0"
+Mosquitto       | 1797696523: New connection from 172.19.0.1:59666 on port 1883.
+Mosquitto       | 1797696523: New client connected from 172.19.0.1:59666 as auto-652BB028-07E3-69D3-4BE5-0E21877A27A1 (p4, c1, k60).
+Mosquitto       | 1797696523: New connection from 10.0.0.5:40211 on port 9001.
+Mosquitto       | 1797696523: New client connected from 10.0.0.5:40211 as om-client-80209 (p5, c0, k0).
+Mosquitto       | 1797696523: Client auto-652BB028-07E3-69D3-4BE5-0E21877A27A1 [172.19.0.1:59666] disconnected.
+Mosquitto       | 1797696546: New connection from 172.19.0.1:44755 on port 1883.
+Mosquitto       | 1797696546: Client 172.19.0.1 [172.19.0.1:44755] disconnected: connection closed by client.
+Mosquitto       | 1797696552: New connection from 172.19.0.1:38025 on port 1883.
+Mosquitto       | 1797696552: Client 172.19.0.1 [172.19.0.1:38025] disconnected: connection closed by client.
+Mosquitto       | 1797696581: New connection from 172.19.0.1:36671 on port 1883.
+Mosquitto       | 1797696581: Client 172.19.0.1 [172.19.0.1:36671] disconnected: connection closed by client.
+Mosquitto       | 1797696581: New connection from 172.19.0.1:48262 on port 1883.
+Mosquitto       | 1797696581: New client connected from 172.19.0.1:48262 as auto-21BB4198-120F-C3DE-DAD8-C5C7A14073BB (p4, c1, k60).
+Mosquitto       | 1797696582: New connection from 172.19.0.1:48268 on port 1883.
+Mosquitto       | 1797696582: New client connected from 172.19.0.1:48268 as auto-C97F3ADF-41AC-3D42-33DB-1012DBB9969D (p4, c1, k60).
+Mosquitto       | 1797696582: Client auto-C97F3ADF-41AC-3D42-33DB-1012DBB9969D [172.19.0.1:48268] disconnected.
+Mosquitto       | 1797696582: Client auto-21BB4198-120F-C3DE-DAD8-C5C7A14073BB [172.19.0.1:48262] disconnected.
+Mosquitto       | 1797696582: New connection from 172.19.0.1:48270 on port 1883.
+Mosquitto       | 1797696582: New client connected from 172.19.0.1:48270 as auto-AE022CEE-20AE-3112-30AD-3A3EFE8C826E (p4, c1, k60).
+Mosquitto       | 1797696583: New connection from 172.19.0.1:48284 on port 1883.
+Mosquitto       | 1797696583: New client connected from 172.19.0.1:48284 as auto-B8718C6F-F1C2-E687-C64C-758E6B1E0046 (p4, c1, k60).
+Mosquitto       | 1797696583: Client auto-B8718C6F-F1C2-E687-C64C-758E6B1E0046 [172.19.0.1:48284] disconnected.
+Mosquitto       | 1797696584: Client auto-AE022CEE-20AE-3112-30AD-3A3EFE8C826E [172.19.0.1:48270] disconnected.
+Mosquitto       | 1797696585: New connection from 172.19.0.1:58854 on port 1883.
+Mosquitto       | 1797696585: New client connected from 172.19.0.1:58854 as auto-A19FEF47-1BF6-F39C-F8FE-79757FDCCA8B (p4, c1, k60).
+Mosquitto       | 1797696585: Client auto-A19FEF47-1BF6-F39C-F8FE-79757FDCCA8B [172.19.0.1:58854] disconnected.
+Mosquitto       | 1797696587: New connection from 172.19.0.1:35983 on port 1883.
+Mosquitto       | 1797696587: Client 172.19.0.1 [172.19.0.1:35983] disconnected: connection closed by client.
+Mosquitto       | 1797696597: Client om-client-80209 [10.0.0.5:40211] disconnected: connection closed by client.
+Mosquitto       | 1797696605: New connection from 10.0.0.5:40242 on port 9001.
+Mosquitto       | 1797696605: New client connected from 10.0.0.5:40242 as mb_vT4ED_lXAqMlFkyVVXlVPw (p4, c1, k10).
+Mosquitto       | 1797696611: New connection from 172.19.0.1:42429 on port 1883.
+Mosquitto       | 1797696611: Client 172.19.0.1 [172.19.0.1:42429] disconnected: connection closed by client.
+Mosquitto       | 1797696622: New connection from 172.19.0.1:43135 on port 1883.
+Mosquitto       | 1797696622: Client 172.19.0.1 [172.19.0.1:43135] disconnected: connection closed by client.
+Mosquitto       | 1797696647: New connection from 172.19.0.1:60862 on port 1883.
+Mosquitto       | 1797696647: New client connected from 172.19.0.1:60862 as auto-BC5A1396-4D86-91B5-E7D1-4A081F74CFFB (p4, c1, k60).
+Mosquitto       | 1797696647: Client auto-BC5A1396-4D86-91B5-E7D1-4A081F74CFFB [172.19.0.1:60862] disconnected.
+Mosquitto       | 1797696649: New connection from 172.19.0.1:33579 on port 1883.
+Mosquitto       | 1797696649: Client 172.19.0.1 [172.19.0.1:33579] disconnected: connection closed by client.
+Mosquitto       | 1797696649: New connection from 172.19.0.1:51974 on port 1883.
+Mosquitto       | 1797696649: New client connected from 172.19.0.1:51974 as auto-A8276681-A5A2-9427-DFD5-5A21E28CE431 (p4, c1, k60).
+Mosquitto       | 1797696650: New connection from 172.19.0.1:51988 on port 1883.
+Mosquitto       | 1797696650: New client connected from 172.19.0.1:51988 as auto-A92942C9-90EF-5410-7440-7E6AFB7A5982 (p4, c1, k60).
+Mosquitto       | 1797696650: Client auto-A92942C9-90EF-5410-7440-7E6AFB7A5982 [172.19.0.1:51988] disconnected.
+Mosquitto       | 1797696650: Client auto-A8276681-A5A2-9427-DFD5-5A21E28CE431 [172.19.0.1:51974] disconnected.
+Mosquitto       | 1797696650: New connection from 172.19.0.1:51996 on port 1883.
+Mosquitto       | 1797696650: New client connected from 172.19.0.1:51996 as auto-2FDE539B-ECD2-1E74-624D-195B9C49FFBE (p4, c1, k60).
+Mosquitto       | 1797696651: New connection from 172.19.0.1:52000 on port 1883.
+Mosquitto       | 1797696651: New client connected from 172.19.0.1:52000 as auto-B4EF68B1-45F6-E766-90B4-A1FAFFEA4C36 (p4, c1, k60).
+Mosquitto       | 1797696651: Client auto-B4EF68B1-45F6-E766-90B4-A1FAFFEA4C36 [172.19.0.1:52000] disconnected.
+Mosquitto       | 1797696652: Client auto-2FDE539B-ECD2-1E74-624D-195B9C49FFBE [172.19.0.1:51996] disconnected.
+Mosquitto       | 1797696657: New connection from 172.19.0.1:42421 on port 1883.
+Mosquitto       | 1797696657: Client 172.19.0.1 [172.19.0.1:42421] disconnected: connection closed by client.
+Mosquitto       | 1797696662: Client mb_vT4ED_lXAqMlFkyVVXlVPw [10.0.0.5:40242] disconnected: exceeded timeout.
+Mosquitto       | 1797696676: New connection from 172.19.0.1:45947 on port 1883.
+Mosquitto       | 1797696676: Client 172.19.0.1 [172.19.0.1:45947] disconnected: connection closed by client.
+Mosquitto       | 1797696676: New connection from 172.19.0.1:55198 on port 1883.
+Mosquitto       | 1797696676: New client connected from 172.19.0.1:55198 as auto-DD2B90DD-86E8-FC3F-90A7-3AFDDEB56280 (p4, c1, k60).
+Mosquitto       | 1797696676: New connection from 172.19.0.1:39639 on port 1883.
+Mosquitto       | 1797696676: Client 172.19.0.1 [172.19.0.1:39639] disconnected: connection closed by client.
+Mosquitto       | 1797696677: New connection from 172.19.0.1:55210 on port 1883.
+Mosquitto       | 1797696677: New client connected from 172.19.0.1:55210 as auto-6DE7EA86-B2C4-7041-7DC9-6C9DAEB56C85 (p4, c1, k60).
+Mosquitto       | 1797696677: Client auto-6DE7EA86-B2C4-7041-7DC9-6C9DAEB56C85 [172.19.0.1:55210] disconnected.
+Mosquitto       | 1797696677: Client auto-DD2B90DD-86E8-FC3F-90A7-3AFDDEB56280 [172.19.0.1:55198] disconnected.
+Mosquitto       | 1797696677: New connection from 172.19.0.1:55216 on port 1883.
+Mosquitto       | 1797696677: New client connected from 172.19.0.1:55216 as auto-847702F8-42F7-1141-BC85-09B78C6FD06C (p4, c1, k60).
+Mosquitto       | 1797696677: Client auto-847702F8-42F7-1141-BC85-09B78C6FD06C [172.19.0.1:55216] disconnected.
+Mosquitto       | 1797696692: New connection from 172.19.0.1:42551 on port 1883.
+Mosquitto       | 1797696692: Client 172.19.0.1 [172.19.0.1:42551] disconnected: connection closed by client.
+Mosquitto       | 1797696709: New connection from 172.19.0.1:55592 on port 1883.
+Mosquitto       | 1797696709: New client connected from 172.19.0.1:55592 as auto-2D4E3D66-28A7-7CB7-1DE4-6621B8611AD4 (p4, c1, k60).
+Mosquitto       | 1797696709: Client auto-2D4E3D66-28A7-7CB7-1DE4-6621B8611AD4 [172.19.0.1:55592] disconnected.
+Mosquitto       | 1797696717: New connection from 172.19.0.1:46573 on port 1883.
+Mosquitto       | 1797696717: Client 172.19.0.1 [172.19.0.1:46573] disconnected: connection closed by client.
+Mosquitto       | 1797696717: New connection from 172.19.0.1:48492 on port 1883.
+Mosquitto       | 1797696717: New client connected from 172.19.0.1:48492 as auto-ED099F84-7C5A-F544-2D01-4C8732A4646A (p4, c1, k60).
+Mosquitto       | 1797696718: New connection from 172.19.0.1:48506 on port 1883.
+Mosquitto       | 1797696718: New client connected from 172.19.0.1:48506 as auto-BB963B4E-F173-279A-75C3-F7C37455D321 (p4, c1, k60).
+Mosquitto       | 1797696718: Client auto-BB963B4E-F173-279A-75C3-F7C37455D321 [172.19.0.1:48506] disconnected.
+Mosquitto       | 1797696719: Client auto-ED099F84-7C5A-F544-2D01-4C8732A4646A [172.19.0.1:48492] disconnected.
+Mosquitto       | 1797696719: New connection from 172.19.0.1:48510 on port 1883.
+Mosquitto       | 1797696719: New client connected from 172.19.0.1:48510 as auto-09292716-32D6-510A-7C66-5F9E19FE6E1A (p4, c1, k60).
+Mosquitto       | 1797696720: New connection from 172.19.0.1:48522 on port 1883.
+Mosquitto       | 1797696720: New client connected from 172.19.0.1:48522 as auto-A6AA254D-2C9F-1A33-4DED-68D20F4B53F6 (p4, c1, k60).
+Mosquitto       | 1797696720: Client auto-A6AA254D-2C9F-1A33-4DED-68D20F4B53F6 [172.19.0.1:48522] disconnected.
+Mosquitto       | 1797696720: Client auto-09292716-32D6-510A-7C66-5F9E19FE6E1A [172.19.0.1:48510] disconnected.
+Mosquitto       | 1797696727: New connection from 172.19.0.1:42499 on port 1883.
+Mosquitto       | 1797696727: Client 172.19.0.1 [172.19.0.1:42499] disconnected: connection closed by client.
+Mosquitto       | 1797696741: New connection from 172.19.0.1:36733 on port 1883.
+Mosquitto       | 1797696741: Client 172.19.0.1 [172.19.0.1:36733] disconnected: connection closed by client.
+Mosquitto       | 1797696762: New connection from 172.19.0.1:38229 on port 1883.
+Mosquitto       | 1797696762: Client 172.19.0.1 [172.19.0.1:38229] disconnected: connection closed by client.
+Mosquitto       | 1797696765: New connection from 172.19.0.1:47208 on port 9001.
+Mosquitto       | 1797696765: New client connected from 172.19.0.1:47208 as mqttjs_4e28ad09 (p4, c1, k60).
+app             | (node:1) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+app             | (Use `node --trace-deprecation ...` to show where the warning was created)
+app             | Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+app             | ⨯ uncaughtException:  Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+Mosquitto       | 1797696767: New connection from 10.0.0.5:40312 on port 9001.
+Mosquitto       | 1797696767: New client connected from 10.0.0.5:40312 as mqttjs_02300e78 (p4, c1, k60).
+Mosquitto       | 1797696771: New connection from 172.19.0.1:57956 on port 1883.
+Mosquitto       | 1797696771: New client connected from 172.19.0.1:57956 as auto-F4691A1C-870B-11DB-6CD7-F73F91708502 (p4, c1, k60).
+Mosquitto       | 1797696771: Client auto-F4691A1C-870B-11DB-6CD7-F73F91708502 [172.19.0.1:57956] disconnected.
+Mosquitto       | 1797696785: New connection from 172.19.0.1:42147 on port 1883.
+Mosquitto       | 1797696785: Client 172.19.0.1 [172.19.0.1:42147] disconnected: connection closed by client.
+Mosquitto       | 1797696785: New connection from 172.19.0.1:53098 on port 1883.
+Mosquitto       | 1797696785: New client connected from 172.19.0.1:53098 as auto-33FB3994-DA68-42C4-5A62-DFFC1CB24AA1 (p4, c1, k60).
+Mosquitto       | 1797696786: New connection from 172.19.0.1:51536 on port 1883.
+Mosquitto       | 1797696786: New client connected from 172.19.0.1:51536 as auto-18D9C283-4F33-5FD4-ABB9-6F3BEBCF31EC (p4, c1, k60).
+Mosquitto       | 1797696786: Client auto-18D9C283-4F33-5FD4-ABB9-6F3BEBCF31EC [172.19.0.1:51536] disconnected.
+Mosquitto       | 1797696786: Client auto-33FB3994-DA68-42C4-5A62-DFFC1CB24AA1 [172.19.0.1:53098] disconnected.
+Mosquitto       | 1797696786: New connection from 172.19.0.1:51540 on port 1883.
+Mosquitto       | 1797696786: New client connected from 172.19.0.1:51540 as auto-E9115FB3-F3FD-8FD3-DA87-A69DFC16E372 (p4, c1, k60).
+Mosquitto       | 1797696787: New connection from 172.19.0.1:51544 on port 1883.
+Mosquitto       | 1797696787: New client connected from 172.19.0.1:51544 as auto-C6C650A6-8BD7-1BE7-2693-C265AE687635 (p4, c1, k60).
+Mosquitto       | 1797696787: Client auto-C6C650A6-8BD7-1BE7-2693-C265AE687635 [172.19.0.1:51544] disconnected.
+Mosquitto       | 1797696788: Client auto-E9115FB3-F3FD-8FD3-DA87-A69DFC16E372 [172.19.0.1:51540] disconnected.
+Mosquitto       | 1797696794: Client mqttjs_02300e78 [10.0.0.5:40312] disconnected: connection closed by client.
+Mosquitto       | 1797696797: New connection from 172.19.0.1:39271 on port 1883.
+Mosquitto       | 1797696797: Client 172.19.0.1 [172.19.0.1:39271] disconnected: connection closed by client.
+Mosquitto       | 1797696806: New connection from 172.19.0.1:39295 on port 1883.
+Mosquitto       | 1797696806: Client 172.19.0.1 [172.19.0.1:39295] disconnected: connection closed by client.
+Mosquitto       | 1797696832: New connection from 172.19.0.1:46527 on port 1883.
+Mosquitto       | 1797696832: Client 172.19.0.1 [172.19.0.1:46527] disconnected: connection closed by client.
+Mosquitto       | 1797696833: New connection from 172.19.0.1:46274 on port 1883.
+Mosquitto       | 1797696833: New client connected from 172.19.0.1:46274 as auto-222AF8FB-5277-74DA-4396-314EE9D09CAA (p4, c1, k60).
+Mosquitto       | 1797696833: Client auto-222AF8FB-5277-74DA-4396-314EE9D09CAA [172.19.0.1:46274] disconnected.
+Mosquitto       | 1797696853: New connection from 172.19.0.1:33299 on port 1883.
+Mosquitto       | 1797696853: Client 172.19.0.1 [172.19.0.1:33299] disconnected: connection closed by client.
+Mosquitto       | 1797696854: New connection from 172.19.0.1:55232 on port 1883.
+Mosquitto       | 1797696854: New client connected from 172.19.0.1:55232 as auto-6AFDF39F-D32E-8DE9-F563-148FC70224AF (p4, c1, k60).
+Mosquitto       | 1797696855: New connection from 172.19.0.1:55248 on port 1883.
+Mosquitto       | 1797696855: New client connected from 172.19.0.1:55248 as auto-8EDE93E2-BD5F-34E6-2FD3-B3E5B9EF177F (p4, c1, k60).
+Mosquitto       | 1797696855: Client auto-8EDE93E2-BD5F-34E6-2FD3-B3E5B9EF177F [172.19.0.1:55248] disconnected.
+Mosquitto       | 1797696856: Client auto-6AFDF39F-D32E-8DE9-F563-148FC70224AF [172.19.0.1:55232] disconnected.
+Mosquitto       | 1797696856: New connection from 172.19.0.1:55262 on port 1883.
+Mosquitto       | 1797696856: New client connected from 172.19.0.1:55262 as auto-9F9D1738-D3EB-F613-A6DA-1E3E161A9CB8 (p4, c1, k60).
+Mosquitto       | 1797696856: Client mqttjs_4e28ad09 [172.19.0.1:47208] disconnected: connection closed by client.
+Mosquitto       | 1797696857: New connection from 172.19.0.1:32848 on port 1883.
+Mosquitto       | 1797696857: New client connected from 172.19.0.1:32848 as auto-8F82AC2C-4EF1-091D-E515-EF70753A59FA (p4, c1, k60).
+Mosquitto       | 1797696857: Client auto-8F82AC2C-4EF1-091D-E515-EF70753A59FA [172.19.0.1:32848] disconnected.
+Mosquitto       | 1797696857: Client auto-9F9D1738-D3EB-F613-A6DA-1E3E161A9CB8 [172.19.0.1:55262] disconnected.
+Mosquitto       | 1797696857: New connection from 172.19.0.1:45356 on port 9001.
+Mosquitto       | 1797696857: New client connected from 172.19.0.1:45356 as mqttjs_4e28ad09 (p4, c1, k60).
+app             | Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+app             | ⨯ uncaughtException:  Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+Mosquitto       | 1797696867: New connection from 172.19.0.1:34245 on port 1883.
+Mosquitto       | 1797696867: Client 172.19.0.1 [172.19.0.1:34245] disconnected: connection closed by client.
+Mosquitto       | 1797696871: New connection from 172.19.0.1:35543 on port 1883.
+Mosquitto       | 1797696871: Client 172.19.0.1 [172.19.0.1:35543] disconnected: connection closed by client.
+Mosquitto       | 1797696895: New connection from 172.19.0.1:34952 on port 1883.
+Mosquitto       | 1797696895: New client connected from 172.19.0.1:34952 as auto-DC1E414F-6CE1-8EB5-2D9B-F50C96DC3FBE (p4, c1, k60).
+Mosquitto       | 1797696895: Client auto-DC1E414F-6CE1-8EB5-2D9B-F50C96DC3FBE [172.19.0.1:34952] disconnected.
+Mosquitto       | 1797696902: New connection from 172.19.0.1:39193 on port 1883.
+Mosquitto       | 1797696902: Client 172.19.0.1 [172.19.0.1:39193] disconnected: connection closed by client.
+Mosquitto       | 1797696922: New connection from 172.19.0.1:41429 on port 1883.
+Mosquitto       | 1797696922: Client 172.19.0.1 [172.19.0.1:41429] disconnected: connection closed by client.
+Mosquitto       | 1797696922: New connection from 172.19.0.1:41114 on port 1883.
+Mosquitto       | 1797696922: New client connected from 172.19.0.1:41114 as auto-B2B46981-417F-0964-1B80-21943C82E1A6 (p4, c1, k60).
+Mosquitto       | 1797696923: New connection from 172.19.0.1:41128 on port 1883.
+Mosquitto       | 1797696923: New client connected from 172.19.0.1:41128 as auto-996D0BF0-6E10-4AA7-6D92-9968FEDFE4E7 (p4, c1, k60).
+Mosquitto       | 1797696923: Client auto-996D0BF0-6E10-4AA7-6D92-9968FEDFE4E7 [172.19.0.1:41128] disconnected.
+Mosquitto       | 1797696923: Client auto-B2B46981-417F-0964-1B80-21943C82E1A6 [172.19.0.1:41114] disconnected.
+Mosquitto       | 1797696923: New connection from 172.19.0.1:41136 on port 1883.
+Mosquitto       | 1797696923: New client connected from 172.19.0.1:41136 as auto-CB7294E6-C6C4-5127-4CDA-14BC0D3F9977 (p4, c1, k60).
+Mosquitto       | 1797696924: New connection from 172.19.0.1:41138 on port 1883.
+Mosquitto       | 1797696924: New client connected from 172.19.0.1:41138 as auto-C614B9F0-95A3-480C-2EB2-D6D1E2EB1F6B (p4, c1, k60).
+Mosquitto       | 1797696924: Client auto-C614B9F0-95A3-480C-2EB2-D6D1E2EB1F6B [172.19.0.1:41138] disconnected.
+Mosquitto       | 1797696925: Client auto-CB7294E6-C6C4-5127-4CDA-14BC0D3F9977 [172.19.0.1:41136] disconnected.
+Mosquitto       | 1797696937: New connection from 172.19.0.1:36603 on port 1883.
+Mosquitto       | 1797696937: Client 172.19.0.1 [172.19.0.1:36603] disconnected: connection closed by client.
+Mosquitto       | 1797696937: New connection from 172.19.0.1:34843 on port 1883.
+Mosquitto       | 1797696937: Client 172.19.0.1 [172.19.0.1:34843] disconnected: connection closed by client.
+Mosquitto       | 1797696947: Client mqttjs_4e28ad09 [172.19.0.1:45356] disconnected: connection closed by client.
+app             | Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+Mosquitto       | 1797696948: New connection from 172.19.0.1:45800 on port 9001.
+Mosquitto       | 1797696948: New client connected from 172.19.0.1:45800 as mqttjs_4e28ad09 (p4, c1, k60).
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+app             | ⨯ uncaughtException:  Error [ZodError]: [
+app             |   {
+app             |     "expected": "object",
+app             |     "code": "invalid_type",
+app             |     "path": [
+app             |       "docking_stations",
+app             |       0,
+app             |       "properties"
+app             |     ],
+app             |     "message": "Invalid input: expected object, received undefined"
+app             |   }
+app             | ]
+app             |     at <unknown> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12650)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115166)
+app             |     at bR.produce (.next/server/chunks/ssr/src_1sng04f._.js:58:115277)
+app             |     at <unknown> (.next/server/chunks/ssr/src_1sng04f._.js:58:115151)
+app             |     at d (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:5740)
+app             |     at d.setState (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:6387)
+app             |     at y.<anonymous> (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:5:12587)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:60755)
+app             |     at c.default (.next/server/chunks/ssr/[root-of-the-server]__1zkv8g-._.js:1:85665)
+Mosquitto       | 1797696957: New connection from 172.19.0.1:53598 on port 1883.
+Mosquitto       | 1797696957: New client connected from 172.19.0.1:53598 as auto-D1654594-B8EE-90E0-32C5-4F115AAD58B7 (p4, c1, k60).
+Mosquitto       | 1797696957: Client auto-D1654594-B8EE-90E0-32C5-4F115AAD58B7 [172.19.0.1:53598] disconnected.
+Mosquitto       | 1797696972: New connection from 172.19.0.1:40933 on port 1883.
+Mosquitto       | 1797696972: Client 172.19.0.1 [172.19.0.1:40933] disconnected: connection closed by client.
+Mosquitto       | 1797696990: New connection from 172.19.0.1:36245 on port 1883.
+Mosquitto       | 1797696990: Client 172.19.0.1 [172.19.0.1:36245] disconnected: connection closed by client.
+Mosquitto       | 1797696990: New connection from 172.19.0.1:42026 on port 1883.
+Mosquitto       | 1797696990: New client connected from 172.19.0.1:42026 as auto-D71E7BFD-B2ED-0D7F-CBC9-D6B21E447225 (p4, c1, k60).
+Mosquitto       | 1797696991: New connection from 172.19.0.1:42032 on port 1883.
+Mosquitto       | 1797696991: New client connected from 172.19.0.1:42032 as auto-B06C4687-1C3B-4051-B9EA-BC3DE8ECE439 (p4, c1, k60).
+Mosquitto       | 1797696991: Client auto-B06C4687-1C3B-4051-B9EA-BC3DE8ECE439 [172.19.0.1:42032] disconnected.
+Mosquitto       | 1797696992: Client auto-D71E7BFD-B2ED-0D7F-CBC9-D6B21E447225 [172.19.0.1:42026] disconnected.
+Mosquitto       | 1797696992: New connection from 172.19.0.1:42044 on port 1883.
+Mosquitto       | 1797696992: New client connected from 172.19.0.1:42044 as auto-061581CD-940D-943D-E115-27D6FD4914A6 (p4, c1, k60).
+Mosquitto       | 1797696993: New connection from 172.19.0.1:42050 on port 1883.
+Mosquitto       | 1797696993: New client connected from 172.19.0.1:42050 as auto-46821E72-811A-A5FE-6406-0757BF847D40 (p4, c1, k60).
+Mosquitto       | 1797696993: Client auto-46821E72-811A-A5FE-6406-0757BF847D40 [172.19.0.1:42050] disconnected.
+Mosquitto       | 1797696994: Client auto-061581CD-940D-943D-E115-27D6FD4914A6 [172.19.0.1:42044] disconnected.
+Mosquitto       | 1797697002: New connection from 172.19.0.1:39925 on port 1883.
+Mosquitto       | 1797697002: Client 172.19.0.1 [172.19.0.1:39925] disconnected: connection closed by client.
+Mosquitto       | 1797697003: New connection from 172.19.0.1:33443 on port 1883.
+Mosquitto       | 1797697003: Client 172.19.0.1 [172.19.0.1:33443] disconnected: connection closed by client.
+Mosquitto       | 1797697003: New connection from 172.19.0.1:33270 on port 1883.
+Mosquitto       | 1797697003: New client connected from 172.19.0.1:33270 as auto-0D4507DC-415D-CCBD-75CA-1D24C4174B7E (p4, c1, k60).
+Mosquitto       | 1797697003: Client auto-0D4507DC-415D-CCBD-75CA-1D24C4174B7E [172.19.0.1:33270] disconnected.
+Mosquitto       | 1797697007: New connection from 172.19.0.1:34239 on port 1883.
+Mosquitto       | 1797697007: Client 172.19.0.1 [172.19.0.1:34239] disconnected: connection closed by client.
